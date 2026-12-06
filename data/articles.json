@@ -1,25 +1,25 @@
 {
  "backfill": {
-  "ann": "2013-04",
-  "balenciaga": "2013-06",
-  "bbs": "2013-07",
-  "ccp": "2013-04",
-  "cdg": "2013-09",
-  "gaultier": "2013-05",
-  "guidi": "2013-01",
-  "issey": "2013-08",
-  "julius": "2013-05",
-  "kiko": "2013-07",
-  "lang": "2013-07",
-  "margiela": "2013-07",
-  "numbernine": "2013-08",
-  "raf": "2013-12",
-  "rafcalvin": "2013-05",
-  "ralph": "2013-09",
-  "rick": "2013-09",
-  "soshiotsuki": "2013-04",
-  "undercover": "2013-09",
-  "yohji": "2013-10"
+  "ann": "2013-01",
+  "balenciaga": "2013-03",
+  "bbs": "2013-04",
+  "ccp": "2013-01",
+  "cdg": "2013-06",
+  "gaultier": "2013-02",
+  "guidi": "2012-10",
+  "issey": "2013-05",
+  "julius": "2013-02",
+  "kiko": "2013-04",
+  "lang": "2013-04",
+  "margiela": "2013-04",
+  "numbernine": "2013-05",
+  "raf": "2013-09",
+  "rafcalvin": "2013-02",
+  "ralph": "2013-06",
+  "rick": "2013-06",
+  "soshiotsuki": "2013-01",
+  "undercover": "2013-06",
+  "yohji": "2013-07"
  },
  "by_designer": {
   "ann": {
@@ -420,6 +420,30 @@
     "title": "Ann Demeulemeester Fall 2012 - Backstage",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95WTdTLUt3SmZJU3ZQZzU3UXNnMHdjV2FhUkdBbWFQbTdjN3BmMGNybEpUNUZYbWZseUNIZUNmc0lleVRodGxsMFpSSlNkbTE1TEVfd1U2VDNGVTJuNHhTcUpsb09RUC1TR3N5a2JkT0FKUHVZS09xM0pR?oc=5"
    },
+   "anndemeulemeesterfall2013": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-02-28T08:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Ann Demeulemeester Fall 2013",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXNTMwNklVTnJxYllnMXI0cmZwMEZtWWdTV1JGdUJmaEJ2Z1ZpQ1Zzc2g3ekpLbUcwOVpfVFhSSXNCejRUV1B6dUZ6aml2dzlpME96WDRTc0d4d2plLXE3eWNBQVhVRTdpVnI5RHdzUVNCQVp0a3c?oc=5"
+   },
+   "anndemeulemeesterfall2013backstage": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-02-28T08:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Ann Demeulemeester Fall 2013 - Backstage",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02NHNoVFJsbHc1VERRaVludnBZVmJMbVZVbTJjTWx2MXZLZXVnSXEydEI2dnFNVkdUbXd0ZGVaVVlBakNaZ19SUHM4Ukd4SWt3Vlh6MHpDNm9OS3JZVTZjblZYNlFGNGl1MkZORTZrWXgxRzZIY0c0OG1B?oc=5"
+   },
+   "anndemeulemeesterfall2013readytowearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-02-27T08:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Ann Demeulemeester Fall 2013 Ready-to-Wear Collection",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFVlOXNvY1ZBZ1g0eEY3QXJzdUpQZF9ScDc2WjN2MFA4dDlkMVg3cEFva09BZC1rdkNQSWdQc0h0dHF4WU0xbGZYS3dBaG9mbkE1Z1pUTnpONHFHcnZHUXJ5OUVzTjMyNTJkNk9YSHFVU1p5X3lPakgzMW1lcXpYRzVfUGY?oc=5"
+   },
    "anndemeulemeesterfall2014backstage": {
     "first_seen": "2026-12-04T23:29:40+00:00",
     "published": "2014-02-27T08:00:00+00:00",
@@ -771,6 +795,14 @@
     "source": "WWD",
     "title": "Ann Demeulemeester Fall 2026: Teenage Dreams",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KT2xadnVLb2E0SlNzZDJqR21oMUdyNWtwbjhFTU5UMXFIcGtZVzBwVFNKNHRWalZnLUxHMEJJLThWV1FiTU9rWS00czJhNWNZYW1icnh1VWdWUXNVTjMzUWg2Skw3T0djQkhOMlItMzJ5Qk0?oc=5"
+   },
+   "anndemeulemeesterfallwinter201314menswearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-24T07:00:00+00:00",
+    "site": "designscene.net",
+    "source": "dscene magazine",
+    "title": "Ann Demeulemeester Fall Winter 2013.14 Menswear Collection",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWZZN1drbGM1Qy1xUEpMTTdEX0Zfdi1kRHp1RkwzYnBtOEN3VXJhTkJFcXotWF9jX05KSUdseDZNeTMwYXN6LUE0OS1DdTRYc3c4NmpxSThqaWhDY0E5eVdncUtqejMxaTlqeTc1WUx3SmRZT2ZSLVJ3QXpOSmVkRFlyeHpoNjRDaVFHTUxuY3VjdmlFV1pPYlhvSzc4R256?oc=5"
    },
    "anndemeulemeesterfallwinter2023": {
     "first_seen": "2026-11-20T23:11:36+00:00",
@@ -2903,6 +2935,14 @@
     "title": "Decoding Ann Demeulemeester's return to her namesake label",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHp3blFYcW1ubDBETDc0dW5ram52MmR3b1Bacmk5cnNnbXMxdlFEbDl0M3FEdGdWOWk5aktZMURkM0ZySFUtRzN2UXVJSTZUZlFDZExlb1ZxcUFHQXJaODAxc1F0M3hVTXFMdXdhbTR5VWp6V3JsUHBOYVJVeGU2aTNOX1ltSHl1MnZTWTYwREVHRnhCalNqalN5cGd2eDUtenRYZEZCYnNQcWhDRTF3?oc=5"
    },
+   "deconstructingdesigneranndemeulemeester": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-02-14T08:00:00+00:00",
+    "site": "wsj.com",
+    "source": "WSJ",
+    "title": "Deconstructing Designer Ann Demeulemeester",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2VGxfQUd4eUZIeE5zZGxRalVJaUtVdWM5MDdLSFBpcWRuZkg5RUtCS1BHMl9nLWVMMjZSc1Uta2djbzB1YUJyUmVHTU84SWNxMTZUR3hjTmkwbHI0NmZCZkc1aGZTYjJxbW9QcVRwS3Byd1F5ZWVVU3hHWm0?oc=5"
+   },
    "designeranndemeulemeesterreceivesthetitleofbaroness": {
     "first_seen": "2026-11-17T21:18:41+00:00",
     "published": "2025-07-23T07:00:00+00:00",
@@ -3018,6 +3058,14 @@
     "summary": "Le sixième jour de cette Fashion Week de Paris printemps-été 2027 s’est achevé au Réfectoire des Cordeliers avec le défilé Lonesome Heaven de Stefano Gallici pour Ann Demeulemeester. Une collection ...",
     "title": "FASHION WEEK DE PARIS - Ann Demeulemeester : figures fantomatiques dans le désert de Californie",
     "url": "https://www.gala.fr/beaute/tendances_beaute/fashion-week-de-paris-ann-demeulemeester-figures-fantomatiques-dans-le-desert-de-californie-20261005"
+   },
+   "firstdibsanndemeulemeesterfall2013look6": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-04-18T07:00:00+00:00",
+    "site": "interviewmagazine.com",
+    "source": "Interview Magazine",
+    "title": "First Dibs: Ann Demeulemeester Fall 2013 Look 6",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPekdScFlFTFQ4TUFfRGh2M3g5T3ZvbTJNTGkzR2pfaWRxazRFZEtaSk5vcHA5SFdyeEYzSjdhT1RNMTNvR0E5ZVlnQm9jcXRxeENsbnZqZmEwcnZ4eGlLQ2liVmVOLXc2VGVvZHQ4X0NJWXZ1N1Y5RVV5NkdGLTJCZlZ4Vy02N19nbWV4N190Q3RCZw?oc=5"
    },
    "haiderackermannandanndemeulemeestersplit": {
     "first_seen": "2026-12-05T21:51:10+00:00",
@@ -3217,6 +3265,14 @@
     "source": "Numéro Magazine",
     "title": "Le défilé Ann Demeulemeester homme printemps-été 2020",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOHlxZ21IV3lJa1R2SGVtSlh6X1BnV3BaOGU1cU9qT0ZmZTJoSlhXNklxc0RKclBZX2EtZENoUHZ5cFoxbmFUS3JCaDBHSDZhZXZZVW5hWjlUV1NPVW9TNTJUSERuNm11NjZWVGJWZ3c2U2lEalNJQVVrb3RkZzYwVHdNaEZJdGRZUzl2ckJVSndGUFU0WllHczBnaF8yRDlVSzRrLXJB?oc=5"
+   },
+   "lookwelovehathairatanndemeulemeester": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-02-27T08:00:00+00:00",
+    "site": "allure.com",
+    "source": "Allure",
+    "title": "Look We Love: Hat Hair at Ann Demeulemeester",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGpISGJ1VWZsaExwMXhpdThlb0pIYTFLSktxVGlXOEQ3RmNYcDQ4V3ZSMW1wNzBrdnY2RmJqNEJhcjRUaTRMLXFZRUdUUldXa08zVkpXVFF2akR0UE5wVGVEUldaa24yTjVSX0RXekhmN3l1bXAzSmNMd01ULU1mU1pyNmh0Zw?oc=5"
    },
    "ludovicdesaintserninandanndemeulemeestercallitquits": {
     "first_seen": "2026-11-20T08:26:40+00:00",
@@ -30473,6 +30529,14 @@
     "title": "Junya Watanabe - Fashion Week - Fashion shows - Womenswear - Fall-Winter 2023/2024 - Paris",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN2JrQU1MNW1qTHYtRWNudGVIYUFVX09aQWdfV0sya0l2STlNZ0lCenVPT2ZXMEJQNzl3YkZnUUVmVGlFVmFmSVZpM3laS24wWVJCaXMtc0tCQmp4N1hnYUg0cWNNTHdwd0xFd2FBSU5lVGgwV0RocDFaTFk0OG54Qw?oc=5"
    },
+   "junyawatanabefashionweekfashionshowswomenswearfallwinter20262027paris": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2026-12-03T09:53:16+00:00",
+    "site": "ww.fashionnetwork.com",
+    "source": "FashionNetwork - The World's Fashion Business News",
+    "title": "Junya Watanabe - Fashion Week - Fashion shows - Womenswear - Fall-Winter 2026/2027 - Paris",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWF9LWWRxMklUdXl0cFh1dHBSVXdsWDVDX3dUVGtHbENnRDR1SnJPOXMxYmNLV0NjM1lQYVBlUmF6VDJZRDlPTUZ6RWN5NnRhc1AxY3hURmpSVjdKVHZGVlNZX21aNjJtWXdKNmF1eXZRY1lJYk9PX3JWdUJuMDJpZQ?oc=5"
+   },
    "junyawatanabefashionweekfashionshowswomenswearspringsummer2024paris": {
     "first_seen": "2026-12-04T23:29:40+00:00",
     "published": "2026-12-03T07:19:37+00:00",
@@ -36069,14 +36133,6 @@
     "title": "The Latest New Balance x Comme des Garçons Sneaker Is a Minimalist Masterpiece",
     "url": "https://www.gq.com/story/new-balance-comme-des-garcons-1906r"
    },
-   "themetsreikawakuboshowdressedfordefiancepublished2017": {
-    "first_seen": "2026-11-16T06:25:31+00:00",
-    "published": "2017-05-04T07:00:00+00:00",
-    "site": "nytimes.com",
-    "source": "The New York Times",
-    "title": "The Met’s Rei Kawakubo Show, Dressed for Defiance (Published 2017)",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMkVNZUxvcEJxMms5RmNlLXEzX1VMU0R6SFdudzJxcHJyV1RyTTNYUEhaMTVIVFd6ODJfRUh3YWh5Sl9jN0NZbDhia1pGaWxmZ0g1U0JLbGxPNjRZcWdQb1VDTzktWm12aTFkaHZPY3BTTHhkdWVYSllwVGR2QUI1UnlwamRYVDB2RGZnbjVtSVctS2dFaGwyQzhya3hGTDQ3?oc=5"
-   },
    "themetstoreannouncesexhibitionalbumforreikawakubocommedesgaronsartoftheinbetween": {
     "first_seen": "2026-11-28T20:23:26+00:00",
     "published": "2017-06-08T07:00:00+00:00",
@@ -37652,6 +37708,14 @@
     "title": "A Man to Pet and Viktor Viktoria Serve up Chaotic Couture Fever Dream with Jean Paul Gaultier — LBB",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUhWRDgzSkE4RThsMXl1NVNPMmtVVVdwVnFYRVlrelRqdktmMXVQRU5GdFdyUGNOUlBBOU1TY0Rnd1lEMTQ0TldISUpiSjVOUDNHUFVUdzBpZUZQcW9XeXk4MmNYaHNLUm5HVGE5UGlxQjVlVDhPa0NkZVBEWldPUEc0SnZBcHFxZlI4?oc=5"
    },
+   "anaispouliottransformsbackstageatjeanpaulgaultier": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-03T08:00:00+00:00",
+    "site": "archive.nytimes.com",
+    "source": "The New York Times Web Archive",
+    "title": "Anais Pouliot Transforms Backstage at Jean Paul Gaultier",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWRONmFPcXliVllaRHBlU1ZmVHpnS0lzUFBwTU0ySms0NTNLSnhRczhnU3k2OVZ6SnVXa1U2dEJSb01UeFBrRG5ORFZONXRVUXE2aEpvaE5rWDZzR2lSNUtpV0E1Z1VQWHl2NTNudVRmMk1Yc09ydjhVNk5ZV1Qtc3A2cVhFT2ZvOVFPU0NmaG1oelQxdVhWRHFSQk0yb2JFa2tKT1lLUDlubF82dV9LZUlEZ05ldHVjelg4?oc=5"
+   },
    "andrejpejiccomesoutastransgenderwomanmarcjacobsandjeanpaulgaultiermodelundergoes": {
     "first_seen": "2026-12-04T16:22:36+00:00",
     "published": "2014-07-27T07:00:00+00:00",
@@ -38601,6 +38665,14 @@
     "source": "Red Carpet Fashion Awards",
     "title": "Cara Delevingne in Jean Paul Gaultier at 'Club Kid' Premiere",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3VzV3E3QnByNGIyR0FmZ2lLQ0FZaGhkd3VPTlhrTnYyT054dWRQcm5CUHVOQm1TWi1vLW4xU01TbmVySlRrMWhrdDJlYktSSEhWVkxpcjd0OGFlRFZtenJLbXF0S21tOTRKLUlMcTRtQ2xZU3lvbS14NmZ2OWF3Z3BnTk81SUttSUhIaEY1SXdXY01QdHFjNzNkWjF5MzJkY01uTHRENVdsRjVNS2hvVkhYWWxLRzBHNzdSbkRJX2NpUkgtLVpMTzlR?oc=5"
+   },
+   "caradelevingnejeanpaulgaultierfashionshow": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-04T08:00:00+00:00",
+    "site": "justjared.com",
+    "source": "Just Jared",
+    "title": "Cara Delevingne: Jean Paul Gaultier Fashion Show",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFRRNmE3VDdSXzJNOWF2YUdnMTkyUjFrY3dFMi0yS3MtX2hjbUt4N1NQTFdEeTNsRGItdk5GSzd4OWtLbVJpOUUxTjJpN2hpQnZKT2YwSW10SkpCamJrT2FyYnNWa1kyVzNhQW1hNE9OSWlCaUxqcGV1NmJMcmxfVUFTMnlUR3JPVHRCb3lSYWl0bzlkYkRlbWxnREFhVTRV?oc=5"
    },
    "caradelevingneposesupastorminmadonnasiconicjeanpaulgaultierconebraasshestealsthe": {
     "first_seen": "2026-11-19T01:28:18+00:00",
@@ -39921,6 +39993,14 @@
     "title": "Fan Bingbing In Iris Van Herpen Couture & Jean Paul Gaultier Couture - 2018 iQIYI Screaming Night & Tencent Star Awards",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONmdzYW5JejRZWUJ2Qkt1YmxnSnAyOE5JSWZaei1WSG5XNXhoUW9KeEoyU1pVNGZiR0VRU2ZFUDlzWTFWTkV5OHM2U3pvdmstYXduQTYyREVvZTdmSncwdzQwSDE5WnltQXlVMll3Y1ZaUUhOLU1DOFpxWF8wMkdiRlM3Y3VRQlFJQkpSYkJSVkNqdVB2NWVlaURxa1Z0d1RNRnpYeVYxaXlmanF1RHJlQ01VYXdPeDJ2QThWUW5lLWtjYXUwX1JiVzNJNk5lOEdHMTllenZqd0FOR1ZTUnB4SktTeXJDY1RORGZ0eXVaR0pnZnVvdEw4WEZHMA?oc=5"
    },
+   "fashionandinteriorsjeanpaulgaultierforlelievre": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-04-27T07:00:00+00:00",
+    "site": "interiordesign.net",
+    "source": "Interior Design Magazine",
+    "title": "Fashion and Interiors: Jean Paul Gaultier for Lelievre",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUtCWE1Bb2tmQlJOajA5bWQ0Wnc0RllzYWt0UmJjMzVPYm9YN0s2N1VrR1BLMnFjX3pFNklkVnFRemE1SzZEdmQ1QWlGMHg2T1c5UFhHN0twRFlldlFJcUR1S00xWnpENUlZVkFzbWpKbVBDVk1vUGZOT2lPQk9oU25RRW9ncE40V2lzVTJkbHJOajA?oc=5"
+   },
    "fashiondesignerjeanpaulgaultierretiringfromtherunwayafter50years": {
     "first_seen": "2026-11-24T16:31:16+00:00",
     "published": "2020-01-17T08:00:00+00:00",
@@ -40294,6 +40374,14 @@
     "title": "Gaultier and Elie Saab channel spirit of Disney characters at Paris fashion week",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1RBSHVvSkhIS1dYVUh1TWJ0VWpsTHE0Qll0dmsxUTNQWDlDNmREZVlwLW9TUGh4d3pkeUY3aFYtMzVtVjdIcktWcU5kOHM5aWR0OUFTNzE1SnE3cWdIV1gyeWk1cnlkYVkydVc2S01wcnpOZUN6N1B0WnkzX1Nhc0NDZUp2ckJLZS0xeGNpLXZ0anFRV01iem8xM003UGotNS14dQ?oc=5"
    },
+   "gaultieratthebarbican": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-15T07:00:00+00:00",
+    "site": "timesofmalta.com",
+    "source": "Times of Malta",
+    "title": "Gaultier at the Barbican",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lbkNqdm12LWFVZ3I1QTVBb1lybWUzQlhiSEhic3A5b0o2elIxU3F2RE5JeXlVQ2tHRllmeXB6Vlg1Y1VYTnBFaWx5QjJhc29fTEVYNTVyQ2Y4cUVabkp6VWc5MF9BVG5BWHhTNTlJb1R1QQ?oc=5"
+   },
    "gaultierbackssivasangaritocauseupsetinqatar": {
     "first_seen": "2026-11-16T06:25:31+00:00",
     "published": "2026-09-15T07:00:00+00:00",
@@ -40397,6 +40485,14 @@
     "source": "Reuters",
     "title": "Gaultier lights up fashion week with provocative ode to smoking",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWUwenlqZTZRTUNueTd3bHd4cFVJNVRSOGVuUzBkWmgyLWc2OEx1SEJBcXUxOFdPV1FUdkNnM0pRbkhPWEU1dlhzRlJPX3hyUUp4RjhsLVhsNDIxbUkza3Y1MmZFVzNCaS05TVFBd1hLUnotWC1KaVpWMDluYjYxcEdkMWM4NFFRdFN5QVJaSmVKT0ROTTVwS0lPY0luOG9NeHo0dTJqZHI0cTJlZ202eXJ2RXUxeGdyZVlQUw?oc=5"
+   },
+   "gaultiermadethemostofmadonnasboobsnsfw": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-04-24T07:00:00+00:00",
+    "site": "thecut.com",
+    "source": "The Cut",
+    "title": "Gaultier Made the Most of Madonna’s Boobs (NSFW)",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUo1TS1QeXk0R29TdldxQ3dva1YtNEZTUHROMERFWlJXZkhEUjJZY3NSQ3FvLUZhSjhWZ3pUMG1Xd2swRXN0MHVidkd3VGxabGxmdjM0MHZuY1ZuTkUwM3A4U1dsZTZrODFabjVKazFKSFhIcmpBMlRjNFRTNzRRV2ZteldaTE84?oc=5"
    },
    "gaultieronhisfamousaussiemuses": {
     "first_seen": "2026-12-03T11:46:12+00:00",
@@ -40549,6 +40645,14 @@
     "source": "Qatar Tribune",
     "title": "Gaultier to headline star cast at Qatar Classic",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXpBTWx0cHlxRW5WWURVT2ZYMGxLam9HbmJILXM0dHF1Z0Q2SDh1QUZNRElXQmw3V0ItclJBLU9qSXRNSUhqVUpfVzNBcDhCM1FuMzBlZ3c3T0t3N19xNlZDS3J3RzBRSFZJY0JRWEEwRGVaZVZGbzE3ODU3UTJWUDkyVGM3eG1QSFJjeXhlVTdzRmFING5nSWlDTFdWUlnSAaQBQVVfeXFMTktydVlsTUlUTERENWtDVExqdHpBWjRYc0xjTUdYNExHUUdZV0FDUXMtLUJQN1Z3ZEZaa0F2ODg5X3pTd2s0Mkdsb0tUb3FfdkZwa1RxLTU0ekgtRGNQUE9lUEZ6MnFDUnVVZThvZGZuaEtSSDhmUVR1aXNacUcwQXZfTTg0bmNtNkJJcWk1bkJSZ3pGZnJfT2JHWUIwdlZ6cVNZR2k?oc=5"
+   },
+   "gaultiervarietyshowpresentsrockerrunwaychicinparis": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-03T08:00:00+00:00",
+    "site": "ww.fashionnetwork.com",
+    "source": "FashionNetwork - The World's Fashion Business News",
+    "title": "Gaultier variety show presents rocker runway chic in Paris",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTlWb1Yxb2UwWWJvUVVCV3JWSENxVmlraWlyS3l6ZkEyT28xZi1tZ0RDU0o2WVhHME5vdlJMSU83eUROVS0zYnE2VlZaUGZzRHN0T1F5cjUyZzdPdGJfeHRFYkNjYVd1Zmh5dVQ3WnluaHNNekxfcWZMMWdXdG1UUWFqOHpnNGJpQXNCVTRwSTF0SzRVZE8wUmd5MGYwSlJMREQyd2dBS1g?oc=5"
    },
    "gaultierxsacaiscoutureconfusion": {
     "first_seen": "2026-11-22T14:53:34+00:00",
@@ -41054,6 +41158,14 @@
     "source": "www.icon-icon.com",
     "title": "Home Fashion & accessories Jean-Paul Gaultier’s Couture Declaration",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxM1phVmhVRU1rbnQ2VWJVcEVpWmFOV2hYb200ZmlnUmlxU1pZR0FsWmhxRm42UmdWdDJFMm9jUXNKelFvZXpobUNOMmNhZFNTVDYxYWl4dzlkTTlCMW1aQ09PZC1HWkhFUVlTZ1Z0aW0zRVM3LWVGTw?oc=5"
+   },
+   "homefashionaccessoriesmadonnascorsetbygaultiersoldfor40000": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-05-24T07:00:00+00:00",
+    "site": "icon-icon.com",
+    "source": "www.icon-icon.com",
+    "title": "Home Fashion & accessories Madonna’s Corset by Gaultier Sold for €40,000",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vV1JGekdha2VzdkE5SUd0blM4NExIU2p1aUgyWFZJeGJOR0FRdVY0TzFiVkRJQm52Njc2SGRhWktMS1VucDhhcVJwNm03aHZLSXdObExYOU52bWFmc2hkY05QbmR6aU9GTHU4VU9jOUsxU2NBWVoxMGVsRGpiZw?oc=5"
    },
    "homefashionaccessoriestheunconventionalmoodofjeanpaulgaultier": {
     "first_seen": "2026-12-05T04:42:29+00:00",
@@ -42458,6 +42570,22 @@
     "title": "Jean Paul Gaultier enters the world of animation",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xTnpxUFpZcUdERHlWazN3NEU3TlNKYko4UlpFaEs0WVQ4a1VneHpzendxWk5vVjI2U3lwTWtmRkVlT01nYVY5a0pqR25DdXAzMHNFNjdoVDhaN0hKRTVpTkhnX1I0dlE0QThpdzhEaXVqU2NaS2NjcEVHRHlwdw?oc=5"
    },
+   "jeanpaulgaultierexhibitioncomestolondon": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-06T08:00:00+00:00",
+    "site": "vogue.co.uk",
+    "source": "British Vogue",
+    "title": "Jean Paul Gaultier Exhibition Comes To London",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3BJUVBMOTRELXUwTVk3OWlWX09oYTFPbFJWTlB6MTFJVzd2RVczXzM3b3p3QUpxanZyczlHUzN1RzdkM3E4QXBxVVk1amczdmlVTDFrcmFESHhqYWUwdEFDWkZtb242YU9mZ2I4blNTZ0lzakFkcEVqUC1Fb0FRR21tT1hONFhEM1M0LVFZSlc4WXRpT2lmU2dCanZTMVI0RHc?oc=5"
+   },
+   "jeanpaulgaultierexhibitionlandsinlondonfeaturingmadonnasconebra": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-06T08:00:00+00:00",
+    "site": "marieclaire.co.uk",
+    "source": "Marie Claire UK",
+    "title": "Jean Paul Gaultier Exhibition Lands In London Featuring Madonna’s Cone Bra",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakRIckxYdmpuTl91SjczQmJvdDJXTG5aSzZWSGdoRUd1LUNUcGw1dnlDZTg3bExWLWh5a01BSS1UNmRNVmxZT3lIVVRtYWRnR0dyV0dIaUwxenFXVW5VbEFianJlbFlXaE52MnBXa1ZvRGFhQWJVbFdvNENGYWdXNGo3T0plVnNOZDRuVlhqMG1URDRVOWtlOXRvS04yb19JN3RfSHpsdzhEandBTmI4dkxZZVE1a2hFV0JmSkRQcnl6cUMtSTRERQ?oc=5"
+   },
    "jeanpaulgaultierexhibitionshowsheisfashionsultimatefilmbuffphotos": {
     "first_seen": "2026-11-22T06:34:23+00:00",
     "published": "2021-10-01T07:00:00+00:00",
@@ -42554,6 +42682,14 @@
     "title": "Jean Paul Gaultier Fall 2000 Couture Collection",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92dEFpTV95ZDZTU0dsNkVWdnFibU96Rm9SNzBPWVRGVkN6elpRbFI3WDJVbUl3eE9TNlZHMXNXampSUDlYRndqZG5Zc21DYmxqRjRrUGc1VkFpSjhrYUtJbmJzOHRNVXFuU2NTSlI1T2IyZzhERzN2UFBoNXU?oc=5"
    },
+   "jeanpaulgaultierfall2013": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-03T08:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Jean Paul Gaultier Fall 2013",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WbWpRMmxEaDlhZTNBYUNhckVHNTh6TVJyR3JCOVI1a2VVVHRNc1N4M0MyelpzVmZJRVp3NFdHNHBud1dSR1MyVS1LNDNOQS1yenl2ZmJIa2VqcjdMb1lrNDRBRVFkVXhUQ25QVkE5RFhZbHdlTUE?oc=5"
+   },
    "jeanpaulgaultierfall2013couture": {
     "first_seen": "2026-12-05T21:51:10+00:00",
     "published": "2013-07-03T07:00:00+00:00",
@@ -42577,6 +42713,14 @@
     "source": "Vogue",
     "title": "Jean Paul Gaultier Fall 2013 Couture Fashion Show",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGN3bjdHSFJlczZUbmxMZl9nemxxU2sxTWxjMmppMkhtVGJ2bjRVWW1YSFhJelhNQnJzdzMwZVRZS0plTlprSW5LTEFjOWFER2J2SmpSVF9SdUM5ZGREQzBfcFFGbUNURnBGYnB3enppM1I1Sk95bjcteFRJMzNZZDB2OFg2OGRHZnRHX09LMkVGcFV5QXpTSA?oc=5"
+   },
+   "jeanpaulgaultierfall2013readytowearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-01T08:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Jean Paul Gaultier Fall 2013 Ready-to-Wear Collection",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHBITWJWRG1NLTBuemtfSGdYNkY5MTBidUliaDd6dE16XzM3c0dySUNqYzFqdWRpS1J0Y0VjblBjazNUSVpaLWZMLXdsaVZtbk9rVVhRa2NnaHlnY1FiMWZialNUb3BPMmpPclFyU2QxYVRXMk5VOXhRZXVUTWpWZk5TSzU?oc=5"
    },
    "jeanpaulgaultierfall2014": {
     "first_seen": "2026-12-04T23:29:40+00:00",
@@ -47593,6 +47737,14 @@
     "title": "Madonna’s Daughter Tapped for Jean Paul Gaultier x Supreme Campaign",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekFRWGxLeUlHU2lISlN4TDlGcUJaSUlNLXlGQ3BOVGJoR2tKaEk1cWwxNGNHbzJ3V2tQLURaVnBtTjV0eDNqQkNTS203dmI3VEZnU2hDME9RQTVnckJwZFBNa3RKN1Y1czR3Zi1ES3NqX3RDQkdGM1lHc1ZlODJMdXFaQmdZTHV4T1htazBCSXJ3TXVzejdLUFliQ0lhRFpyNEVNa1N0NDhaSVFpVzVVUDJqR0pIb1luek5hYU9nTkxqXzQ?oc=5"
    },
+   "madonnasgaultierbraonshow": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-06T08:00:00+00:00",
+    "site": "independent.ie",
+    "source": "Irish Independent",
+    "title": "Madonna's Gaultier bra on show",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMVdsR1o2bFZqQ09TRDh0dlFhTkljYjBhUWpQUEQ2NXZCYjMxSVZrS0hfM2J0NEo4VVAwQjY4YzAyZDZXWmMwbFlKTDBlTzQ0S3V2TUlpN0JZUE1tV21xTzRBMkZxUjdSOVo2Unp2Nnd6clJQeTdmSTBZNWYyYm1ZQk05WGZHTS1GaGE0MlhNLTRva0loWGVkN3g1Mm9MQQ?oc=5"
+   },
    "madonnashowscleavageinfriendjeanpaulgaultierslatestensemble": {
     "first_seen": "2026-11-22T21:00:35+00:00",
     "published": "2021-05-28T07:00:00+00:00",
@@ -47600,6 +47752,14 @@
     "source": "Daily Mail",
     "title": "Madonna shows cleavage in friend Jean Paul Gaultier's latest ensemble",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZjMwNjkxWjdGVEw2UTB0V1JSTzZqeTR3bW5yMThlcHNTVDdlZDFHYkdEZmotU3Y2bnRJcUNIVWVZbGdEd1prc2ZkSGxSVGxGaGgydE5hNUpvam16cVh2VWZPdVZhdnVkWVVWckM0RlJ0Q1k1SVlacWl4MmFuUm9BckJNWHR6NE5fZTdlMlYtMVlPdjBPRmliemt3eTNFTVB2MU0zRlg5ZVJ3dlk?oc=5"
+   },
+   "madonnasiconicconebraisnttheonlykookybradesignedbybirthdayboyjeanpaulgaultier": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-04-24T07:00:00+00:00",
+    "site": "glamour.com",
+    "source": "Glamour",
+    "title": "Madonna's Iconic Cone Bra Isn't The Only Kooky Bra Designed by Birthday Boy Jean Paul Gaultier",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhOGF2Q3lQWV9ydXAtdnpQM0dRTzlmOXUzUTJVUFQ4Uk8xMmJyaGcxNWp6dktOSEFEekh2eF9jdW1WTnFXZTdJdEtnWEFpamhjNmdXV0c5UGNsejVfR2RwMXdqVG9oYkZzbVNRQg?oc=5"
    },
    "madonnateamswithjeanpaulgaultierforexclusivecharitytshirt": {
     "first_seen": "2026-11-19T09:28:12+00:00",
@@ -48176,6 +48336,14 @@
     "source": "Vogue",
     "title": "On the Podcast: Nicolas Ghesquière on His Women Collaborators, the Advice Jean Paul Gaultier Gave Him, and the Enduring Attraction of NYC",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55NVlRR0w4MmJmSEZsaUwtSlZYT2tGZE5WYkVQb1Y0dWxtQUc3UjFUYW02SmpGblZzLTYxa1hHZ3BiSkU3bGpUeEVSbzFtR3ktMkU4Ql9yYUFrTWFNcmNIbGFBblVOczRITDRCQzhXbkJfaDdKMlFMd2dn?oc=5"
+   },
+   "oohlalajeanpaulgaultierinterview": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-04-10T07:00:00+00:00",
+    "site": "dazeddigital.com",
+    "source": "Dazed",
+    "title": "Ooh La La: Jean Paul Gaultier interview",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZlJIbE9rcjhIdFlaYWF2OVlYX3gzbjdwT1JrcVozbkhjVVQ5cExDRzlCWUNtZW5ueEN5eDZZbDk1RWhSdzZlNHFTa2xhemZWTUVBQzNMOUg3cFVCdWxON09jZ2lYWHdRQkVwY0lOWlh1X3kyX29VbzUtckFaTWZobzg4WXB2eXJzNm4yM1R4bUlkbDd1ZUE?oc=5"
    },
    "ownapieceoffashionhistorywithjeanpaulgaultiersvintagevault": {
     "first_seen": "2026-12-05T13:52:15+00:00",
@@ -50468,6 +50636,14 @@
     "title": "Vivienne Westwood and Jean Paul Gaultier’s designer flair in demand at auction",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRDlaQWY0bm5RQUVNVzc4bDRSS1FWcnl4U1owMlFoSklkeUd4UFd6VGpFeFRoVlE3VFNzWk5IZ1lhME55allvVTRfT1VDcHk4NFAtdm4yZnNWd2hGS1FMSWFvRXB6ZExJb2wtMGpnZGRWWUhpb2RZZEw5Vmpyd3FrLWpBUElaOWpscGM2YlN2MkNsOGNWbzZ3RHNfMld4QzUxckpCbzNxQlAxOGxJWk00Yw?oc=5"
    },
+   "viviennewestwoodjeanpaulgaultierviktorrolfplayonstyle": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-03-02T08:00:00+00:00",
+    "site": "timescolonist.com",
+    "source": "Times Colonist",
+    "title": "Vivienne Westwood, Jean Paul Gaultier, Viktor & Rolf play on style",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeklzc2dSOUh5NUlqZ0J6MTZpTDR5YngwdnlkQXBFanU4V3JBeVEyWDhVc3NrcXA2SjB6NnlJeV9NOVUxMVQ4MXlrT1N3UE8tWFhBYVdUWUNZd3ZfVjQxd205SWxqYTRZLTUycV8tMTRqRzY1SDBWZnRKQVRrOC1aVjZUZ0dmcEhzbzdUUzdCai1BdlZnRHpqRndINThWN1pUeWhJMkowbVlZZGg2dkdwMDdSbEpoakNVTHFySA?oc=5"
+   },
    "vogueannouncesfestivalspeakerslineupincludingjohngallianoandjeanpaulgaultier": {
     "first_seen": "2026-12-01T11:10:08+00:00",
     "published": "2015-03-11T07:00:00+00:00",
@@ -51485,6 +51661,14 @@
     "source": "Dazed",
     "title": "8 moments of innovation that defined Issey Miyake’s legacy",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMHF1UkdabG9tNm5PX0Y0bFU4ZHhUN0NzZVlyLWhtVlRXRXozY1g5Rno2T1hDUlVhcWJiQW5RemVSZ19hSXVzMlBadmx4Nm42RzVhNUZoUWsxVnlMRGY1c0JpWjNSSzM3R2ZJQ09TekR0Rkp2R0VMMkRteWg2blVQbGJNWUkzSkxlVlUtdWVWb3RYd1RRcVZtRnhidTVJeEQ4XzdTalpQNUtWanllS3FWYUYzNmR0N1VWMFBjQVRDcHVkUQ?oc=5"
+   },
+   "a2004designbyisseymiyakecollectionofthekyotocostumeinstitutegiftofisseymiyakeinc": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-07-22T07:00:00+00:00",
+    "site": "seattleglobalist.com",
+    "source": "The Seattle Globalist",
+    "title": "A 2004 design by Issey Miyake (Collection of the Kyoto Costume Institute, Gift of Issey Miyake INC.)",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1J1S1g0MDVXYnRpOVBWN29Lb3A5TXNETEpST2ZJWnI1T3RZdnA5Z01YZHlwdEJrMVd1UUhFRGF5bTV5WlpQdTlvNEN0T2pfemR4SkVhdkJpaTZmYzhxa3Z3Y0ZaRlRQOEVFSHpfMzdvTHZFMDlDN3ZZV3Q2ZldvNmZWZjd5RDVfYnFWM3FwamNWbndjZWJhbw?oc=5"
    },
    "a220isseymiyakephonesockiscomingplusthreeothercultiphoneaccessories": {
     "first_seen": "2026-11-17T21:18:41+00:00",
@@ -56393,6 +56577,14 @@
     "title": "Issey Miyake Spring 1998 Ready-to-Wear Collection",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PcG5wQW5kY1dDYUtvMHQ3MW9scF9XTjE2dzNiOG9PNnlmcVhidDYzNFVYY0h6a1loWjVNTkxYbC1heU9EdkQ4S2ZXYk5neVJwSkYtYl9WZlJqdXZ5N3lfYkYwWExjc3p3YlhNSEkyT1IwX3hyV3lvMkhfdE05ZUk?oc=5"
    },
+   "isseymiyakespring2014menswearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-06-26T07:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Issey Miyake Spring 2014 Menswear Collection",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NN2M0UEdSYlBtaHBqUGRUd2tXa1dwaHFnNXFEbGxQQU16TENFYVpBTE1wMk1DakZmcjBpTW1IZ3IxVHUyaDduWV9CMHZPRjRoM3d6QVBwcDVkVHo2ai1aUjNmVGhyQVNzSGtZTFFtRklPZ3lfVjUxLQ?oc=5"
+   },
    "isseymiyakespring2014readytowearcollection": {
     "first_seen": "2026-12-05T21:51:10+00:00",
     "published": "2013-09-26T07:00:00+00:00",
@@ -57464,6 +57656,14 @@
     "source": "The Straits Times",
     "title": "Love it or laugh at it, Apple x Issey Miyake’s $299 iPhone Pocket is already sold out in US store",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFJkTVVwR3dvX0JkRG90RTZ5ajh4amxjWkdxTUV3R3FFX1hSUjZ4TS13M2FRSEdWbVZ2N2ltZHY3N25QdUgzbnFNRzNFUG1xM2JjS0dKcEFhcTVOSF9RM1NNcEZyTEI4dzZxYnJGd0dueEFDeTRxU2FMdGs5VFNkUTM1MlpPaU9aY1RhX0lSVlkwdWtsajBIRm1BTVI5TFRxc3hNTzFGN3FId0RjNTRtVVV5NXVKWlYtQW5j?oc=5"
+   },
+   "lumenscomintroducesineilightingcollectionbyisseymiyakeforartemide": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-08-20T07:00:00+00:00",
+    "site": "news.cision.com",
+    "source": "Cision News",
+    "title": "Lumens.com Introduces IN-EI Lighting Collection by Issey Miyake for Artemide",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSjd3NS1EejZaNGN3VDMyVHZraTlEdkM0dnBIUk9yTGkzVVVKRWFjZVNEOTZBandrNkhfRzdLcDRxQzlWTUxOeDA4QjA0djJIRnVPNjlrNGJOLWRaYTdUbFZhSm93SmFKek9FOFViYVREUmxTcnVJd19FMVBhNlg4UV9xV1dkVGZLTjFueFZQcGJvZWRwNkF5VWRMNUQxTkpTLTVvc05iVkNrcExQUDNQNlFRbEpKRVBtWnVEcWxnUQ?oc=5"
    },
    "lunchwithjonathanandersonandisseymiyake": {
     "first_seen": "2026-11-29T18:14:16+00:00",
@@ -58648,6 +58848,14 @@
     "source": "Broadsheet",
     "title": "Stocking Rick Owens and Issey Miyake, Fashion Boutique The Shelter Opens its Second Store – This Time in a Former 1940s Dunedin Clothing Factory",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVG1Gc29MN0t5MUlBRzdlYXJ2dEotanNiS29nM1ZMT2dTUW5IYTdYQW5OdS02WEZ0MWdkNk5keTV4YlBlWDBpT0VLNnBqY0VldkZ6YnhPelVWelJNZF9aUUNKd0ZZYzZWN05GV2dxSWtXSm93RlFTNUYtZWtJRk1FZjgyYnRMWkVuQkdyUlQ2MUpjeWdyZF9fT3V4d3lHbnFwUzZiNkV3?oc=5"
+   },
+   "storiespleatspleaseisseymiyakecelebrates20thanniversary": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-06-14T07:00:00+00:00",
+    "site": "the-spin-off.com",
+    "source": "the-spin-off.com",
+    "title": "Stories: Pleats Please Issey Miyake Celebrates 20th Anniversary",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUm8tTVNzWFl0ampYclFTRVQyX3c1bmU0VzZRM0FMc2M5ckRRdjBwQTlaZEQzZFQwbjNBRzR6a1ptTURKcUNONlFfUm1JdGdTQ09mcmloWTdnYWhPNEIwRGoyQVhqaGw2YU1WY2NlWGJ2QWRaNzZoZkZybzlmWktpeWVZZ2YzUE1sTzlfQVVfSXdhUlE0dGRvUXJYdlk2dEtaR1Bj?oc=5"
    },
    "stssyparodiesultracollectibleisseymiyakejacketswithss19tshirt": {
     "first_seen": "2026-11-26T11:26:55+00:00",
@@ -62109,6 +62317,14 @@
     "title": "Kiko Kostadinov - Fashion Week - atmosphere - Menswear - Herbst/Winter 2025/2026 - Paris",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmV5TVg2V2VCMlk0eEhDc2hGZzFJMF9BajZHTnRXUnRUX3lIUTlicFBhTmdMUHdhSnRjU0xoM1lGamZsUm9wZUFDaHRHcF9seXdiMGV6UnFQZ2pDRkZ0Wml6WlYwbktUQUotaWFNUkl5c2lyMzRWVzNORDlETzQxSXRB?oc=5"
    },
+   "kikokostadinovfashionweekdetailsmenswearfrhjahrsommer2024paris": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2026-12-05T18:55:53+00:00",
+    "site": "de.fashionnetwork.com",
+    "source": "FashionNetwork Deutschland",
+    "title": "Kiko Kostadinov - Fashion Week - Details - Menswear - Frühjahr/Sommer 2024 - Paris",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMFl1Q19SVWFIYVMwSU9HbnY4bS00a2t5R0l6cTJYUzcwcDdzd1c5UW9YUG1DcnhORElrMmx4QUhPSUl1NnBxZ0NFaDlNRkFZVmw2bHpMVXBaUzhzS1BDZVB6M0VWWUVMcnZqbkxuWmI4OVV3RlFRVDR3eTc?oc=5"
+   },
    "kikokostadinovfashionweekdetailswomenswearspringsummer2023paris": {
     "first_seen": "2026-11-20T00:57:06+00:00",
     "published": "2023-08-15T18:04:57+00:00",
@@ -63139,8 +63355,9 @@
     "published": "2023-10-04T07:00:00+00:00",
     "site": "gq-magazine.co.uk",
     "source": "British GQ",
+    "summary": "From the Gel-Quantum Zientzia to the Gel-Teserakt, over the past six years, Kiko Kostadinov has worked on some of the most hyped Asics sneakers known to man. But, just when you thought that hype for ...",
     "title": "Kiko Kostadinov's Asics Novalis Gel-Teremoa is the designer's sickest sneaker yet",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkx6Ny1kdGtTWS1CU1M3d2hVQlJIM19JOEtPMU1JcjgyMl9nNDRFMGRnYnl5dkVHT0llWjJoRkRIMWgyQlVzZ254Snk5S0k0YkttcDFscnVHZEJleERpaU01a0piTm9LWHR2TmVaMTAxSWRocVBaOHd1QnB1T3lTTnM0RHhBYlVrWlgyag?oc=5"
+    "url": "https://www.gq-magazine.co.uk/article/kiko-kostadinov-asics-novalis-gel-teremoa-2023"
    },
    "kikokostadinovsasicsnovalisgelteremoalaunchesonnovember3rd": {
     "first_seen": "2026-11-20T00:57:06+00:00",
@@ -66355,6 +66572,14 @@
     "title": "Dallas Contemporary to Feature the Works of Helmut Lang in a New Exhibition",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2xLRHhldVRsbnpER2p2VzktRHlSbFFub242WUZvdnJrTlJuekVyckdjUHg2RDdHTEJURjA3MGx0UVViQlZrUWlFREUteUJEWDd6UG80WnF2dkRuSUFxOHFaNjlIUEdNcFdNOTRrY3hScHo5eDA5Sk93dTkyNEdTRm1MaUh1MXl0aTRmUkdWckdPQUFTZjZlb3h5WXFoQnA1WXl5VjA4dTdTSWxsRkFvRG42Y1MzN1F1?oc=5"
    },
+   "diannaagronhelmutlangshopper": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-06-17T07:00:00+00:00",
+    "site": "justjared.com",
+    "source": "Just Jared",
+    "title": "Dianna Agron: Helmut Lang Shopper!",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRk9rQnRKNzlXM3lPMUo2UF9kZl9MclRSN08tTW9MVWc2N054ellVNnNCZWVMQ0pSd3pReHlzTkROdFEzUWlISGtranFrZHdwOTBtY2hLMWFSOGJIRGZEMEVDWWs5ZEU2UmEwSDdXX0JibkUzMkk1dXNWdGhyWHpta0NicC1NTk93V1BVUg?oc=5"
+   },
    "dilyspricethe86yearoldskydiverturnedhelmutlangmodel": {
     "first_seen": "2026-11-27T03:14:06+00:00",
     "published": "2018-08-21T07:00:00+00:00",
@@ -67696,6 +67921,14 @@
     "title": "Helmut Lang Resort 2011",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXRQQWpabjM1VkRCYXhzXzBCbWZlbHRwX3BXNTFibzc5R1JsOXFTRVlyUVVMcE9aS2s5eWhCdUF6eGJ3SGZRRWZXMElndEhPQkxPUi1Bel9OS0otVHVtemVlZGRKNXVpMXAxckw4N0ZHcHlZVENiUVdSSy1XSDh2Rw?oc=5"
    },
+   "helmutlangresort2014collection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-06-03T07:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Helmut Lang Resort 2014 Collection",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LV01ZNmJwaXNUUk5JbzBvWjB3UUtlbzRwWlNrTTBBOHM4ZmR4eEV0WlpnMV9hY08zc0l6d2tfLXFEeEY5Y1czaER0RVpBNmpwVl9lSWJDRUNkbEVaWFhFSnpWeXZrV1hBS2Vn?oc=5"
+   },
    "helmutlangresort2022adcampaign": {
     "first_seen": "2026-11-21T23:58:15+00:00",
     "published": "2022-02-15T05:13:27+00:00",
@@ -68717,6 +68950,14 @@
     "source": "Yahoo",
     "title": "Hilary Duff’s Black Helmut Lang Midi Dress Rests on 2 Thin Strings",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzI0U3VrNmxmcFR6M0FfTnJXUEtwS0YzdkNra29HM19WRE9SUGZrcFJxbmRMbWNtdng4WXpuTDE0N1ptV1pPWi1DM1dMSmRIWGZmS19JbWxGWVpRZzZ0MDRqRXBYUTZITTNMNWJQVVJvT0JDbEVDZk5DTnFzcTVGWUxzdDVBVF9MNmlkcEVfYWVwT2JvR0VpUFduMWtMR0JG?oc=5"
+   },
+   "hishersthehusbandandwifeteambehindhelmutlangonhowtheyworktogetherandwhatmakesahe": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-05-18T07:00:00+00:00",
+    "site": "nationalpost.com",
+    "source": "National Post",
+    "title": "His & hers: The husband and wife team behind Helmut Lang on how they work together and what makes a ‘Helmut girl’",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2tzR2YyN1BDNE5BSTRhSzJpQWdhaTkwTXpzdnA4dTF6ZFBrUE5RZTRVN2V2dnN2MVRBejZuVEpnV2xnTExqUlBSLS1KaEdRU0V1ZkdGTm1PQXBIemRhOGpBdFhDdk1LYnZnUmVQeFczSFVyRDZxOGxranZVYVBwdTNfOHJMUldoRDRxc3doQXQ3YVFoTTVnMzhOakhPTVJrcTRKQUdZZFZrNTROWjUwZHQ1NTBJRWttNGg3eFJpRExjOXpoajFtQnhLVjQ4VGVld3p6ZUNrRGRoM0IwSTlR?oc=5"
    },
    "homefashionaccessoriesthereturnofhelmutlangandtheimmaculateoutfit": {
     "first_seen": "2026-11-28T12:20:07+00:00",
@@ -89906,6 +90147,14 @@
     "title": "Enough With Filterworld — Miuccia Prada And Raf Simons Embrace Our Bonkers Humanity",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ydmZ6S0Mybm44QU13UzVOcHNiREpZemY3YUYwdWdDZzgwZ3VxWUJjSVVwd2hTWUNiY3J4NkFjRlZnYjBVSmh3NVM3NlM1SUN2ZnVSUFNwd2dxc1FSMDFnTkVEQWxxM0tHbTc2Zg?oc=5"
    },
+   "essentialfredperryxrafsimonsfallwintercollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-25T07:00:00+00:00",
+    "site": "daman.co.id",
+    "source": "DAMAN Magazine",
+    "title": "Essential: Fred Perry x Raf Simons Fall/Winter collection",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeS1fQldMcjZhc3JoNzVaSUlfV05ZV1FEZXRlaVZ1cmZfUzQyZk9BekMyRkFmYXdfZXdrYlpqckVaSWhRLUk5WHBpRDNqV2NVMldSTFkydE52dDMwQUxQcFZUclBSV0JhOEJIcW41T1BlaktkNk1FSVFfRFVxQkI1ZDg3NzcxZw?oc=5"
+   },
    "evenmiucciapradaandrafsimonsthinktherestoomuchfashion": {
     "first_seen": "2026-11-13T06:47:06+00:00",
     "published": "2026-02-18T08:00:00+00:00",
@@ -90307,6 +90556,14 @@
     "source": "HIGHXTAR.",
     "title": "Fred Perry x Raf Simons: 15 years celebrating counterculture",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRWpsZjhlaUpSeEJ0NFA0SFgxQWlqeFdJVGpOOXR2Q01kT1dISDV6bzZTQ21LcWx0cUppQnI5VnVsaURfamRObDBDaTE5MEp0Ty13eERXOFd6c3VEanF3Yy1FRjBDTjNkaHVWZHFQczVkYUdFVkhhS0dsR1R6THRIQ0JvMjNjMG8yUHJKdQ?oc=5"
+   },
+   "fredperryxrafsimons2013fallwintervarsityjacket": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-30T07:00:00+00:00",
+    "site": "hypebeast.com",
+    "source": "Hypebeast",
+    "title": "Fred Perry x Raf Simons 2013 Fall/Winter Varsity Jacket",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGdiRHVqeW5wYUxqZm9WdDhpSUJNWG1Sa0t5Z2k2WHo3cU1Mc2tEQng2aXFKWDBXSDlNMHFOWndUa3RLUXVhSERoMWZ2R0pIUWppbDFZMUZEeXN5a0xLVE5vU1hkVmMteHJXbzc5b0hiSHdPR00yNWxQZld6RmhYbWU1enVJN0NfRGMwag?oc=5"
    },
    "fredperryxrafsimonscapsuleinspiredbylondonpunksubcultures": {
     "first_seen": "2026-11-24T05:37:17+00:00",
@@ -93075,6 +93332,14 @@
     "source": "notion.online",
     "title": "Raf Simons Collaborates With Fred Perry On New Collection",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14RzdPRzIyWVBxTjdiaGRMOW1ycXQwdkNtM2ZzWExVUFlkOW8yNmtNcmI2RUQ0MWlJb1ZYZWpfNnV4dmZuV0NnSzc1clhMU3RzUkgwdnVENHUxc18tdVhENEN4M09VZ0Y4cWUtMzYzWQ?oc=5"
+   },
+   "rafsimonscollaboratingwithartiststerlingruby": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-12-18T08:00:00+00:00",
+    "site": "us.fashionnetwork.com",
+    "source": "FashionNetwork France",
+    "title": "Raf Simons collaborating with artist Sterling Ruby",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQzJzbmlWWmFLbWlabEt4OFVhNG5lZUtDRVRLSjZLOTRkMmpMZ1pVODBfU0dwQXRkck00U0hTWmtnX2VFbndWWlZSOG1nZ3JZeE1yaTdFUWRiOGh0NGhBakxZemxOb3NBMW1vYWk4bVVjUGlIb2FYbi04ZEh2UVVYTEFPTk43aDNtU0ZVSnlLczR2X01PLUg3SjFFT3RHdw?oc=5"
    },
    "rafsimonscollaboratorsterlingrubyislaunchinghisownfashionline": {
     "first_seen": "2026-11-26T11:26:55+00:00",
@@ -133594,6 +133859,15 @@
     "title": "Soshi Otsuki | BoF 500 | The People Shaping the Global Fashion Industry",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uckFpZkh5MUhXRjEzbG53ZmRIQ3h4Ym9HYUFkLWhyMDR6TmNfd3lZdmNiSHAxTEM0ZklaTHhQZ2hLeE9YQkJsZ1hlQ3ktUU9PMDR6OC1KdUJJZU1Zb3pFQXFlajU?oc=5"
    },
+   "soshiotsukidesignersoshiotsukiwinsthe2025lvmhprize": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2025-09-03T11:14:00+00:00",
+    "site": "wmagazine.com",
+    "source": "W magazine",
+    "summary": "Soshi Otsuki, the Japanese designer behind menswear label Soshiotsuki, has won the 2025 LVMH Prize. The announcement was made in Paris on September 3, after a jury comprising Jonathan Anderson, Sarah ...",
+    "title": "Soshiotsuki Designer Soshi Otsuki Wins the 2025 LVMH Prize",
+    "url": "https://www.wmagazine.com/fashion/lvmh-prize-winners-2025-soshiotsuki-steve-o-smith-torisheju-dumi"
+   },
    "soshiotsukidesingersoshiotsukiwinsthe2025lvmhprize": {
     "first_seen": "2026-11-16T06:25:31+00:00",
     "published": "2025-09-03T07:00:00+00:00",
@@ -136646,6 +136920,14 @@
     "title": "Undercover 2006 S/S: Gothic Punk Reimagines Spring",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalgyT19aaldJV1lpZ1ZMUF9aWE1mZ2U4QTk3b3d2SnJBdWczNXlOM3M3c2hHbG9NZWtheG9fVVhfcERaSEpSNUpmckYtV3lYYmpHd3VBazZWandfYV9neWczS21Uc2g1OG5UZXVPQjZRUTN6U2dSeGlNd0dhQ3E0SFpiOFVuTy1j?oc=5"
    },
+   "undercover2013fallwinteranatomicouturecollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-07-11T07:00:00+00:00",
+    "site": "hypebeast.com",
+    "source": "Hypebeast",
+    "title": "UNDERCOVER 2013 Fall/Winter \"ANATOMICOUTURE\" Collection",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEpGVzlOMzlFMkluU1F4NkVKRUM4LWQzUnJEVW96Zk9WeHduOTJGQmh6QnlKZ0FZY25lcDZaRlJucEQ5R2o1clFKQUJMZmZhQmk2bVpRTTlJejN0QUJpM1h5V3gtZXJZX2V3dHM0QTl3UlVGbzl4d0YyUklkbnREM1hmYkg1elNJbnc?oc=5"
+   },
    "undercover2014springsummerlookbook": {
     "first_seen": "2026-12-05T21:51:10+00:00",
     "published": "2013-10-30T07:00:00+00:00",
@@ -138682,6 +138964,14 @@
     "title": "UNDERCOVER’s “NOISE” Jacket Combines a Flurry of Quirky Design Accents",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT2tGOWllTG1lSXJtcUVranlHQnRPTzAxeFJ5dGVLRXNBMldqWF9TZWhXSEhqWGVEeXViLVo4YjZiLUZkZDRwbEEwOWgyckRtTUJiZlE2NjVyWGlLZnhaVVVmSkVrbGdhOXRNX1Y5Z1JrRjZ0dHhuREZGSHdWOUJwTWNXZ1ZXZw?oc=5"
    },
+   "undercoverspring2014readytowearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-24T07:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Undercover Spring 2014 Ready-to-Wear Collection",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TdDE4MjNYRGRCbWN6QjJXSHBuM0dYR1JpeTJCWmxUclVzN3E5S19NNHBrbEkzYVVwYzBJWmthdWFXanhmelE3cnR6LW9oV1lZX2d0d1BocE1YN2NMbFFMVXJMQ2hwNzhWa2RGcFl5WDdaN3FCdEQ2RDlMQ3c?oc=5"
+   },
    "undercoverspring2015readytowearcollection": {
     "first_seen": "2026-12-04T23:29:40+00:00",
     "published": "2014-09-26T07:00:00+00:00",
@@ -139413,6 +139703,14 @@
     "title": "UNDERCOVER x Nike GYAKUSOU Capsule Has Landed",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DR0VFN3hYbTA3QU9vcHJNQjB2TndlT2x1NXVHZkZfbUhBWWpyMUQ2b1dSaVVNNEQ5ZHM2VEdUWlFkSHlCNnNXc21Cd29jSGY4Mjg2RkJzSjdibmFmRjE3RWQ5ZDA5elhpbW53eGVKX3RRSjE2TFRqRDJB?oc=5"
    },
+   "undercoverxnikegyakusouholiday2013collection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-25T07:00:00+00:00",
+    "site": "sneakernews.com",
+    "source": "Sneaker News",
+    "title": "Undercover x Nike Gyakusou – Holiday 2013 Collection",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbzhyU1ZXOUI4MXpHOWVIMEJ5Tm1jeUxpZ3RlT3NEZU5hVDNncjZSYks3dmZaa2xGaDlCMTVQbll6VDdqMkNZSzh1LWNBc1doVmRCNHM4aXlfQ2lEN0lVSHREajhyc0FTWHlLQzBPWS10c2FsSzFWVUFqLVBxdTdyb2RqUXRhanBvSXpnQXA1ONIBjwFBVV95cUxPbzhyU1ZXOUI4MXpHOWVIMEJ5Tm1jeUxpZ3RlT3NEZU5hVDNncjZSYks3dmZaa2xGaDlCMTVQbll6VDdqMkNZSzh1LWNBc1doVmRCNHM4aXlfQ2lEN0lVSHREajhyc0FTWHlLQzBPWS10c2FsSzFWVUFqLVBxdTdyb2RqUXRhanBvSXpnQXA1OA?oc=5"
+   },
    "undercoverxnikeoverbreakspreceivesofficialreleasedate": {
     "first_seen": "2026-11-23T21:44:18+00:00",
     "published": "2021-02-16T08:00:00+00:00",
@@ -139844,6 +140142,14 @@
     "source": "Sportico.com",
     "title": "2025 U.S. Open Apparel Trends: Nike’s Loss Is Adidas and Y-3’s Gain",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXZJLVpFSHhrUE1qc2dsZW91X0w5RVBIY1h4WXBVMUdIdUFqNkR3VFZwU3RqYnZtQktoa29rWUNlWmtfbzhqbGRTWDBCNEw3ZHV5dmxRTFZGT25yZ3RoSnJQNnFaTXZCWGlKR3hZcm54QnQ4eUZSbnNmcWpfcXQzOVlnRHZON1JaV3NPOWpTVGp1SHdQT2JsRXgyeVM?oc=5"
+   },
+   "20oddquestionsforyohjiyamamoto": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-24T07:00:00+00:00",
+    "site": "wsj.com",
+    "source": "WSJ",
+    "title": "20 Odd Questions for Yohji Yamamoto",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbF9MbkpncGwwWVppb3ZucG5jbFJHektTNnpFWjBLWE9pRndtUjNqWEY5V043MHhFSlNpbmY4VjZyMEg5RHZJYkJyTi00c1JfVHpzcDZmQVJZcXlEOE56R2dsUFJCUnRDSVpqOEw2LTd5eFdsbFppdEd5Q3cxLWk4dg?oc=5"
    },
    "20yearslateradidasy3unleashesthef50tunitbeastpackagain": {
     "first_seen": "2026-11-17T12:33:10+00:00",
@@ -140319,6 +140625,14 @@
     "title": "adidas Bringing Back The Y-3 Qasa High \"Triple Black\"",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUxfRVlhR1hNN2tjUlFLYXlCUjFUS2s0NFh2ZG9BdjI0aW1vd0FvS1dqYzFkbnBDWGlidVhNUnJJTllITndCMHFYTUU0QmN0SDR1THRfLS1IQ2c2akJIeld5MTlwMmo0MGFWNDRnQ2IzZzdod0oyTVllNFEtdXZhRDc1Mk5fMzlIWElGbw?oc=5"
    },
+   "adidasdropwildnewyohjiyamamotodesignedadizerof50": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-25T07:00:00+00:00",
+    "site": "sbnation.com",
+    "source": "SB Nation",
+    "title": "adidas drop wild new Yohji Yamamoto-designed adizero f50",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORmVDSVhTdTNLT0dTUVB5aC1QSWtOTkFFUkFLdnhCSU5lTHV5clhjUVNQN0ttQy1vTE5EaVplcXFEamxjUGNaNkVUbVVNV2FEWkphbGxTQVpveDZXSENaclluVTQzU3o5SkROTzlBeEhfLWZUZWVGVXN5OVhtaGxIY2NNbTQ2X0FsSE4waHZQWHU5cjRubDVhTA?oc=5"
+   },
    "adidaseyesthefutureinthey3itogo": {
     "first_seen": "2026-11-21T04:03:34+00:00",
     "published": "2023-03-13T07:00:00+00:00",
@@ -140478,6 +140792,14 @@
     "source": "Hypebeast",
     "title": "adidas Unveils Real Madrid's 2014/15 Third Kit by Yohji Yamamoto",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTJaS3c2OHFyaTY2eVp5WHBKclFrOW5vTl9pcUpzNFYwZWF3XzZTcFhMTXJRMklnMmxkb1ZTNXZkbVdtdnJrRHZ0Tk52eUpEekFLXzRBY3R2ZWZCeHhGajR6X1I3N1FlZVVBU09KaEV6dFBDU2ZaVjNxdFhnZVpXQkh1QmtoWjFDM3R4VzdJZVllR3NqemdB?oc=5"
+   },
+   "adidasunveilsyohjiyamamotoadizerof50liondogbootsofgyasizardesjonnysteelesideline": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-25T07:00:00+00:00",
+    "site": "mlssoccer.com",
+    "source": "MLSsoccer.com",
+    "title": "Adidas unveils Yohji Yamamoto adizero F50, lion-dog boots of Gyasi Zardes, Jonny Steele | SIDELINE",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2pCeTNYYnpwbVpkWUs1c3p0ejhqcXROeVByS2pYVUVZcjFZOUxObElUOTRfZFBSYi1aWkxmMGQxd3BsU0UxV2ZjUmJvRGdoQll4TW9HUHR5dURrdU0xMldUTERoYUpIdU5CSE9sd3JIQUp2YTQwUEt5RmhIcDVDOEt0RkxkdTNBN1pKRFIwcHpscFBCbkk5Ny1GU3hCTGpCNkxNaUFSTnlidlZmUVlERw?oc=5"
    },
    "adidasxy3deliverdrop2offirstperformancerunningcollection": {
     "first_seen": "2026-11-20T08:26:40+00:00",
@@ -141797,6 +142119,14 @@
     "source": "Sneaker Bar Detroit",
     "title": "adidas Y-3 Qasa Low II Primeknit",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WRE9MYy05YkI0M2dqNmdLVU11UFVnRndhTXFSd2p2a2c0Q280REU3ekwxU1pTVk1VYzBZZUttNDJ3T1AzNFpHMC1vd0tSaVVfNmRJaUtZTnBCV2Z6bDFWazYwYXg4VkNTQ3EwU0pFcV8?oc=5"
+   },
+   "adidasy3qasaracer": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-22T07:00:00+00:00",
+    "site": "sneakernews.com",
+    "source": "Sneaker News",
+    "title": "adidas Y-3 Qasa Racer",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JenB6VkI2eUxlVjlRSEhwc0QyeUFkNWJrMnhjbEdSVkhZQUcyTEprdmNGc3cxazlFUEZucDBpeFFQXzdQdTQwZGozcmdHM3ZvdXBJMS16bGcxWFJEdEVkUTZXWXJ2a0to0gFoQVVfeXFMTkl6cHpWQjZ5TGVWOVFISHBzRDJ5QWQ1YmsyeGNsR1JWSFlBRzJMSmt2Y0ZzdzFrOUVQRm5wMGl4UVBfN1B1NDBkajNyZ0czdm91cEkxLXpsZzFYUkR0RWRRNldZcnZrS2g?oc=5"
    },
    "adidasy3qasasandalreleasesincoreblack": {
     "first_seen": "2026-11-29T09:24:54+00:00",
@@ -144654,6 +144984,14 @@
     "title": "Jaws on the Floor: Mercedes F1 Debut adidas Y-3 Collection",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSDBLYzhnYUQyWEU1UXBubHlNV19NNXZKdVBINTE4X1B1bUc0Qi1yOFVDSk9DLUNoNWlrc1JudmJON0tiblkwNEVCajBQQVFoYXdvVC1PVF9sQS1GMHEzTUd2T2J5WFdKbEQxVktGZF9jLS1VRnVtdFZDaHMtcFYyWWNic3g4OVFvbnU4TE05VkxJQ0hiMHpXcjVNbHNXeDlIQ04ydEFfMA?oc=5"
    },
+   "joemanganielloy3fashionshow": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-09T07:00:00+00:00",
+    "site": "justjared.com",
+    "source": "Just Jared",
+    "title": "Joe Manganiello: Y-3 Fashion Show!",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNd0VJNzJtZDBnTUhiOU5RT0pQcmFrazNNeG0wMm1KU0JuekZnUmdQbm51QzJicEt6UGhNdlpsX2JyWE1nQmxVcTJhRzItOWx0eGRzZmNHd3lHbTFrOG9FbVZteW5QQlk3SFJQOEtLOGJYd0hsVjNUMW5B?oc=5"
+   },
    "judebellinghammodelsrealmadridkitwithy3linkupandfansloveit": {
     "first_seen": "2026-11-19T18:37:43+00:00",
     "published": "2024-03-25T07:00:00+00:00",
@@ -144709,6 +145047,14 @@
     "source": "Crunchyroll",
     "title": "Junji Ito's Tomie Goes High-End Streetwear With New Yohji Yamamoto S'YTE Collaboration Line",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYWVxb2NsQ2VXa0x4M2pQSTBWR1hsZzhGZThxRFhtT1poeF9vSXBNWjBIcTZadTdMRUhXbHhxWG5Ud1BKUlU0dVRaRmVlQ0dMUEd3cE1WT09RaDlwLUh4VURlQzJoQ0FFdHFwaEpCaVBXcVhZWDYtVWpIa2ExUmJFd3diTFU4cHVSb2FiUDBCSTFld2tSNjUyeXRITXQydmZ3al9Id2g0VVRBb3JBdko0NTRwdjVBT2lLeUVGSGtWRU4ySUlFdkk5Y0RRQkJqakgxeEFzak5B?oc=5"
+   },
+   "justinbiebershowsoffnewhairdoaty3fashionshow": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-08T07:00:00+00:00",
+    "site": "justjared.com",
+    "source": "Just Jared",
+    "title": "Justin Bieber Shows Off New Hairdo at Y-3 Fashion Show",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdm1fRGl3Q1RDQmdYWkpiYlBpdXVRV21VUHF5VWF2VnBWQjdNSVdHaV9PWS0xX3FCakR1ZFVxa1puckc3WVdOOEw3Q3dLWDlWbUpWSVV2emNNeDlJQnFEUmVhV2RDUloyelJpclNzdGZCSzB1bVBLSEtQeEVIWHNoMm9KM1pZN0NtS1pIWlBnY3puS3VleWhZ?oc=5"
    },
    "katsuripresentsy3exhibitshowcasingthevisionaryworkofyohjiyamamoto": {
     "first_seen": "2026-11-16T11:00:16+00:00",
@@ -144865,6 +145211,14 @@
     "source": "Sneaker Freaker",
     "title": "Material Matters: The Influence of adidas Y-3",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVWswNS00UUNEb1BoN2daZmZLQV9RWlZUQUpxdG9ZZjY3ZmJ0N3ZlcFRnTVB6Y0F6cEFPbFB4aGE2Wm90QnRsOGNUUWhEUnhZUFA0X0lySWY1VHp5eERaNkE4azVPX0J0ekt2UDA5b0h1a09CYXZKTWMteXl0bWNhNmE1TWNpYzBjcVdnWDMzSWVuU08zV3FB?oc=5"
+   },
+   "meaninglessexcitementfootwearbyy3andpetersaville": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-28T07:00:00+00:00",
+    "site": "dezeen.com",
+    "source": "Dezeen",
+    "title": "Meaningless Excitement footwear by Y-3 and Peter Saville",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGhMdmNzNndPMXpmUE9GTFpHZ3gyYXBUckZqbUI1MkdqUFFnVlJtZmN5VlRpa3hqOUFBeUpiVTJUN1FZaDE5ZFBJZUNsaEx2cTM0Ym5HQ1lIckVtQ0ZBUVhuUHh1aDFQYW5pZTBLRzY1ellBRFNCcUNTWUtPaTFwT0lPN1VSdGhFVDA3NURXSElBeVJfdkJWUlQ3YjJIbFU?oc=5"
    },
    "meaninglessexcitementspringsummer2014fashioncollectionbyy3andpetersaville": {
     "first_seen": "2026-12-05T21:51:10+00:00",
@@ -145146,6 +145500,14 @@
     "title": "No One’s a Better Fit for Y-3 Than Noah Lyles (EXCLUSIVE)",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3bnBuS0Zfd1NzdjhJQnhNM3JlYW5LcldGZC1wT2pTRkxEWHAtVkN3UXczNUpjRDNyYnFyM18zUW14SVJ4YjBRcFo0cjNRVU9waWozdXBreFFrRjhETmowU2tqMDMzcnFjTW9ITFRn?oc=5"
    },
+   "notesandquotesfromyohjiyamamoto": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-08-12T07:00:00+00:00",
+    "site": "sleek-mag.com",
+    "source": "Sleek Magazine",
+    "title": "Notes and Quotes from Yohji Yamamoto",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xZ3c0N1pWV2dEM29oZkJkOE5uUkFWWk9OTm1VSVZKMlpEUUl1UDJic2t2d3AtWGpGa1VVUExaQXlicmhSb0pyeWEzTlE0bnNxT0ttVlB5d18tMDE5WnVNeUxqX3Z1aTVQNmpyc0RiNklsMDAydmoyYkdEbw?oc=5"
+   },
    "officiallookattheneighborhoodandyohjiyamamotopourhommessecondcollaboration": {
     "first_seen": "2026-11-20T00:57:06+00:00",
     "published": "2023-12-05T08:00:00+00:00",
@@ -145346,6 +145708,14 @@
     "source": "AnOther Magazine",
     "title": "Perpetual Revolution: The Paradox of Yohji Yamamoto",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX19GSGN5Sms0TTJ1VVlfWTFVX0NidkQ0S3NqWnMxeVlNRWdJVnAxZjR4VURUN09GdDJTRFFLMDNvZTJCVkVzdENpenZaNUloVnY0ZTFuRWpaWWo0b0NSNU80VzV4RXNFRVkxeVJBWGROQXd4WUZPZ2NETTFrNkxLTWhrc0FIR3I5ZFBWcnpseFJhaFR0S1VaUDNzNFVTcVU?oc=5"
+   },
+   "petersavillexadidasy3meaninglessexcitementcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-29T07:00:00+00:00",
+    "site": "sneakernews.com",
+    "source": "Sneaker News",
+    "title": "Peter Saville x adidas Y-3 “Meaningless Excitement” Collection",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVY4ZDItaEVJZ2RsQ2dQX3JLUHY0NHZHd3FBX0t4aE5MQ1hfMXRfcVRYTDZLOVFkOGZSa2V2bVNaT21IT3lSek9rdFBmR0RTRi15MEZzbXlWYzdGdDJQaTloVGZWa0MzSV9UZkhabWstOGk0c0NCRjBpVjkyTjhVdnlPdWxHXzBrbGg1VGlGcThhWnRLcHZ1Wk5ycHrSAZwBQVVfeXFMTXVWOGQyLWhFSWdkbENnUF9yS1B2NDR2R3dxQV9LeGhOTENYXzF0X3FUWEw2SzlRZDhmUmtldm1TWk9tSE95UnpPa3RQZkdEU0YteTBGc215VmM3RnQyUGk5aFRmVmtDM0lfVGZIWm1rLThpNHNDQkYwaVY5Mk44VXZ5T3VsR18wa2xoNVRpRnE4YVp0S3B2dVpOcnB6?oc=5"
    },
    "petracollinsandmonihaworthreimaginey3sss25collection": {
     "first_seen": "2026-11-18T19:33:57+00:00",
@@ -147014,6 +147384,14 @@
     "title": "the worries and wisdom of yohji yamamoto",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHbURHSFhXVGJGT0t4QjdjMnpnS0lPSWRiZUJPR0RQcjFOVTNxUTBTWTNJNEV4M203eWh1QXNRTjRST2RIQVJfdmVMOGpmTVNPY1gtMF9GMU12bjBnVmF5cmVGanQ5ZmlNbm41NnB2YnZJQQ?oc=5"
    },
+   "they3anthology": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-08-01T07:00:00+00:00",
+    "site": "dazeddigital.com",
+    "source": "Dazed",
+    "title": "The Y-3 Anthology",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4VjBtTUV1QnRmR1BMVnl3N2txOF8yQ29jNXp4Q1RrX3E1cFd3MnZMZUJpT1RuT2hMcWxSMjZUZlYyODdOcnF4OTZVYjFzR2dRcUY3X0hzVXZOOFJDelljSE10Q3c1R3FUN09Xa1hUVkxQT2lzeklxWUR3?oc=5"
+   },
    "they3futurelowreturnsinwhitecoreblack": {
     "first_seen": "2026-11-29T18:14:16+00:00",
     "published": "2016-12-15T08:00:00+00:00",
@@ -147940,6 +148318,14 @@
     "title": "Y-3 Bashyo High-Top Black Sneakers",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmOTg3Y1Vtd1lvR0p5eGk5VXJiZ0VCR2VxSlk1VGlZREpvN0RyamhFeW54US02RnlWOHNwV0c5SzVTcmJtbng3SkYtdEg3MWRxaFRGU1VuZ1hhRk5lT3ZiWXY4c2RoTkZjYjh4T3FiVy1wSGs?oc=5"
    },
+   "y3blackleathergsg3boot": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-22T07:00:00+00:00",
+    "site": "hypebeast.com",
+    "source": "Hypebeast",
+    "title": "Y-3 Black Leather GSG3 Boot",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wdXkwM3h1RkIxNTI5VkFROGRTOW5LOGxRYkdRb3NkZ1ZkRHdwSkxaN1U2bk84X1RsVzZReWdoUzNQV1BSLTROMHpGNksySldreGxfR25aRHQ2ZnRIdW9mbEhwOXhIdkU?oc=5"
+   },
    "y3blendstraditionaltailoringandprogressivetextileswithtwoelongatedjackets": {
     "first_seen": "2026-11-25T19:37:45+00:00",
     "published": "2019-08-07T07:00:00+00:00",
@@ -148075,6 +148461,14 @@
     "source": "HIGHXTAR.",
     "title": "Y-3 connects naval inspiration with GORE-TEX",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fOXdPVFNxUkhydzEzdzVrVHdjaG1OeUdnQXp6eDk4UEJjVExicFVacFVQVEMxTE9xUEhSbmRXRDg3WGdDakxjZU1ld0FPdlpNMVBvdQ?oc=5"
+   },
+   "y3coventgarden": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-08-30T07:00:00+00:00",
+    "site": "drapersonline.com",
+    "source": "Drapers",
+    "title": "Y-3, Covent Garden",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iUkJzWW1XUXJFZTF1Y3ZOTE9qR2FlUTdrLXpveElHVmNJejVKYlgyMnE3R0R3T1dvTWF0bGlXR1FjWWN2a3pveFo5NXpXNXZIdENFWWppTXd2djREbFlWOEUxalgtS0VS?oc=5"
    },
    "y3createsflightsuitsforvirgingalacticpilotsonworldsfirstcommercialspaceflights": {
     "first_seen": "2026-11-16T06:25:31+00:00",
@@ -149443,6 +149837,14 @@
     "source": "Highsnobiety",
     "title": "Y-3's Predator Is Field-Meets-Fashion",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OWG92WTdqcW5ZdHBFTzlLZU1wQmpLNVNDS2hRWVhSSUh0RGtxZ3hrdW9ud1BvN2EyRHdrZWpqZU9ZcDZPSEFqQWNFQ05zNnctS0FydUlLTUhzeXBIVnBPTGVDaFRRNkNBeWRyTXNn?oc=5"
+   },
+   "y3spring2014readytowearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-07T07:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Y-3 Spring 2014 Ready-to-Wear Collection",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94ZktOZmp2SXBnWWR1cGlJb2xVeFluUTQ1eFRZampVMnB6cWVzdVFHb1lZaXJmWDBMVDlva1o3MDlEenQtMkZTNU53QlJmbGpfY3NOVk5fZ3VGZG1HdVVOTW9VaXhtOW5lY2w0c1dqUkk5bVk?oc=5"
    },
    "y3spring2015menswearcollection": {
     "first_seen": "2026-12-05T04:42:29+00:00",
@@ -152587,6 +152989,14 @@
     "title": "Yohji Yamamoto’s Portrait Dresses The Subtly Elevated adidas Y-3 Stan Smith",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZpSGlxLTlEajNzTUt0OTY0MkdtbEgwWUtDLUhiZDFkQnJmN2VVRFlNQzRXY1VXTGg5VDFGVjhNNndIZ1pFcG5tLXV6UDI1YVptSkNpeXE4UkY1WVNMVXVkNGtQWkxzZEZmNkRPcHYwZFJkdUF5NVBkQ293LTZhTHJpalhOejFh0gGIAUFVX3lxTE1qZmlIaXEtOURqM3NNS3Q5NjQyR21sSDBZS0MtSGJkMWRCcmY3ZVVEWU1DNFdjVVdMaDlUMUZWOE02d0hnWkVwbm0tdXpQMjVhWm1KQ2l5cThSRjVZU0xVdWQ0a1BaTHNkRmY2RE9wdjBkUmR1QXk1UGRDb3ctNmFMcmlqWE56MWE?oc=5"
    },
+   "yohjiyamamotospring2014readytowearcollection": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-26T07:00:00+00:00",
+    "site": "vogue.com",
+    "source": "Vogue",
+    "title": "Yohji Yamamoto Spring 2014 Ready-to-Wear Collection",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ1VsMnFpUS12alU0WTk5a0pGY19LbU5DVEVEY0FGWTVNc3dmMlk5T3ptbGpiWVJsaFNlNktQUF9nVmhQSHlPRl8yVHlhVnFPU0dKbXZtclk1eFVjekE0UjRhazU0Q1Zzc1JNd1ZvbzVJeENFS3VxaU9zeUVNSTdOWjB3?oc=5"
+   },
    "yohjiyamamotospring2015menswearcollection": {
     "first_seen": "2026-12-05T04:42:29+00:00",
     "published": "2014-06-25T07:00:00+00:00",
@@ -153285,6 +153695,14 @@
     "title": "Yohji Yamamoto: ‘The Fashion Business Is Disappearing’",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDRvcWxuMW52RmZWMmlQbzBGeThRdkdrWUI0Mk94VW1ockFNYlB2R2tfNHNSamYzY1Qyd0J2V3J4TTF5NnN0emNscEpUeE1halNNUkpoZlczMkJKRU9QOERhMnhWYllueldsOG55d0V2Umg1ZVV1UC1lU3IyMkNmbjlOSTNWbjlCUG55RVlJRVZwcEdWR0RDWmR0SVpQazV1d0hGTTNzNFc1dWxycnBJcHZJR2lJbHhsR3VHblNn?oc=5"
    },
+   "yohjiyamamotothefashiondesignersworkinsoundandimage": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-07T07:00:00+00:00",
+    "site": "theguardian.com",
+    "source": "The Guardian",
+    "title": "Yohji Yamamoto: the fashion designer's work in sound and image",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1FDeGs1Nl9QdHNYam41cDRUSjFieUtmV240NHpNVEJHNHJEV1JCV0F3bnJPUE9mSHFjdzUtQ0lzUjQ1T2RjcFFsOW84b3NlS1ZsaC0zT2dPb3FMTzZid0tQMTRDQXBud25QNGhRbFVIRTdtRWNjN2Rva2M3R3V4LUdaVEpSTC1wb09HTU5zaEdlcEtqaDM1THlHdDdxUzdVM3JSS2d5TV9qdw?oc=5"
+   },
    "yohjiyamamotothephilosophicalshow": {
     "first_seen": "2026-11-29T01:35:41+00:00",
     "published": "2017-06-26T07:34:41+00:00",
@@ -153479,6 +153897,14 @@
     "title": "Yohji Yamamoto Writes Letter to the Future at 10 Corso Como",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVlwOEdyX0tlaU92Q0xSaGd4Z2JGYUlXOVJIRW55cGE3V1FDeW1KTlptLW1xcW0wVzBVMUo3RFBDNmgwdWtOUkY2N2lQTGprVzQ1WVQ4QnZETTlVTTFHZkV0UmFHYlRWQXF2WmZOcEExVjI4UklyMDBxWGE4N3FPc3JxVkdRVmNOYkowYWVyak1TcUxWMUhzVmNwb2hDRnViLUpz?oc=5"
    },
+   "yohjiyamamotoxadidasadizerof50": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-10-25T07:00:00+00:00",
+    "site": "hypebeast.com",
+    "source": "Hypebeast",
+    "title": "Yohji Yamamoto x adidas adizero f50",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KdjF4ZXNLUTUxandCQ3pNOWlSamtmdEdDVlRuRHZ3Ym5pNGdxVXBrUTVkZkNCX2dwRDNrcDlhTVFnUjdrXzR5bzdfMTF2cU0wMTVKcU5fb0g2VkxTSkJBY1g3RFM0eXV6Zm1LSFNFZ1JZMUk?oc=5"
+   },
    "yohjiyamamotoxadidasadizerof50cleatrealmadridthirdkit": {
     "first_seen": "2026-12-04T23:29:40+00:00",
     "published": "2014-08-27T07:00:00+00:00",
@@ -153550,6 +153976,14 @@
     "source": "Highsnobiety",
     "title": "Yohji Yamamoto x NEIGHBORHOOD Comes Rockstar-Approved",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYNF9ubE1WSDRSZUdpM1AzU1JfeldoMUE0UWFMSTl0cVFzWTRCZm9UT1l3a21KNHF4UTREMk9haVlUZWF4UEdnY1pfX0kxZVp5Rk5xRTZBZFVIMGltcGp1T1drajQxOWtsaVRDLWgzdml1ekJBWHFkMw?oc=5"
+   },
+   "yohjiyamamotoxnewera59fiftycap": {
+    "first_seen": "2026-12-06T02:52:33+00:00",
+    "published": "2013-09-04T07:00:00+00:00",
+    "site": "hypebeast.com",
+    "source": "Hypebeast",
+    "title": "Yohji Yamamoto x New Era 59FIFTY Cap",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lckJRMS1wcGc0Wm1FUmZBUi1FRnljOVZaZ3MxUTdzcktWWVpVUFZzWlFHQXdQakJ1SUptejdUZnlSWTc0YlUyYzF1dkpZSmxWS0pMSmktbmlOYXFBZEJic3pDdnZKTmVK?oc=5"
    },
    "yohjiyamamotoxnewerafallwinter2018collectionthefirstitemsfromthecollaborationare": {
     "first_seen": "2026-11-26T20:30:09+00:00",
@@ -153732,127 +154166,115 @@
    }
   }
  },
- "checked": "2026-12-05T21:51:10+00:00",
+ "checked": "2026-12-06T02:52:33+00:00",
  "filtered_out": {
   "Back: Ann Demeulemeester": [
-   "Exclusive: Dominic Lord's New Single \"Overworld\" (Vogue)",
-   "Mens Style Spring 2014 – How to Wear Paris Fashion Week Clothing Now (FocusOnStyle.com)",
-   "In Bloom: 4 Florists Behind Some of Fashion’s Most Dramatic Sets (The Business of Fashion)",
-   "Miami shopping: The top 5 boutiques and fashion destinations you need to hit up (FASHION Magazine)",
-   "Bachelorette Nominee Sarah Stephens Strips Back for Black Magazine (Pedestrian TV)",
-   "Mary-Kate and Ashley Olsen accused of ripping off designers (Tribute.ca)"
+   "Model Athena Wilson’s Androgyny Isn’t a Gimmick (The Cut)",
+   "Photos: Stranger than Paradise (W Magazine)",
+   "Designer Walter Van Beirendonck mixes metaphors and silhouettes at Dallas Contemporary (CultureMap Dallas)",
+   "Model Behaviour: Miles Langford (Dazed)",
+   "Architect Charles Correa's works go on show at the RIBA in London (www.wallpaper.com)",
+   "Human nature: the fall and rise of fashion model Danila Polyakov (New East Digital Archive)"
   ],
   "Back: Balenciaga": [
-   "Cate Blanchett Goes Pink for *Blue Jasmine* (W Magazine)",
-   "Who’s That Girl: Hanne Gaby Odiele (Interview Magazine)",
-   "Mark Jappy Gonzalez | BoF 500 | The People Shaping the Global Fashion Industry (The Business of Fashion)",
-   "Salma Hayek fits 6 designer outfits in 24 hours in New York (New York Daily News)",
-   "From the August 2013 issue: Get your first taste of fall's fierce furs and animal prints in this photo shoot starring Alyssah Ali (FASHION Magazine)",
-   "Cate Blanchett Blue Jasmine Premiere Dress Pics 2013 (Refinery29)"
+   "Punk Fashion Is Focus of Costume Institute Exhibition at The Metropolitan Museum of Art May 9–August 14, 2013 (The Metropolitan Museum of Art)",
+   "Fashion Jewelry: The Collection of Barbara Berger at the Museum of Arts and Design in New York (The Jewellery Editor)",
+   "Nicole Richie shows she's daddy's girl with adorable family pictures (hellomagazine.com)",
+   "Anna Laub Loves Brigitte Bardot, Loathes Over-Accessorizing (W Magazine)",
+   "Tony Salamé | BoF 500 | The People Shaping the Global Fashion Industry (The Business of Fashion)",
+   "PPR becomes Kering (Kering)"
   ],
   "Back: Boris Bidjan Saberi": [
    "Nike Air Max LeBron X Low University Red/Pure Platinum (Hypebeast)"
   ],
   "Back: Comme des Garçons": [
-   "T HOLIDAY (The New York Times)",
-   "Dover Street Market opens a New York outpost (www.wallpaper.com)",
-   "Dover Street Market finalises New York opening (FashionNetwork - The World's Fashion Business News)",
-   "T HOLIDAY (The New York Times)",
-   "Weekend Must: Visit Dover Street Market New York (The Cut)",
-   "Dover Street Market New York (Dazed)"
+   "A Closer Look at the Loewe x Junya Collaboration (AnOther Magazine)",
+   "Robin Givhan: The Boldest Designers in Paris Are Women (The Cut)",
+   "Nike Air Foamposite One (Doernbecher) (Sneaker Freaker)",
+   "Cub Cuddles (AnOther Magazine)",
+   "Ysaunny Brito Transforms Backstage at Kenzo (The New York Times Web Archive)",
+   "The Colorful History of the Little Black Dress (Published 2013) (The New York Times)"
   ],
   "Back: Helmut Lang": [
-   "Man Repeller at Holt Renfrew: The best nuggets from our live Q&A with the blogger turned writer in Toronto (FASHION Magazine)",
-   "Frieze 2013: what they're wearing – in pictures | Fashion (The Guardian)",
-   "Proenza Schouler opens second New York store (FashionNetwork - The World's Fashion Business News)",
-   "New TV dramas dress up with haute historical looks (New York Post)",
-   "Pop-culture costumes that fright, delight (USA Today)",
-   "Vanessa Traina Loves Her Mother’s Hermes Bags, Wearing Heels at Work (W Magazine)"
+   "Tim Blanks (Interview Magazine)",
+   "Mona Sharf, Scott Swanson (Published 2013) (The New York Times)",
+   "Photos: Five Stars: Daily Celebrity Style Sightings Week of July 8 (Vogue)",
+   "The Smiling, Pretty, Famous Shoppers at Super Saturday (The Cut)",
+   "Kelly Ripa to co-host Super Saturday Sale in the Hamptons (New York Daily News)",
+   "How to wear white in winter (Vogue Australia)"
   ],
   "Back: Issey Miyake": [
-   "Ms. Style Icon: Amanda Brown on Tina Chow (Telekom Electronic Beats)",
-   "High notes (South China Morning Post)",
-   "Men’s Rhythmic Gymnastics: A Japan Original (Nippon.com)",
-   "Paris Fashion Week Spring 2014 Take aways: Pleats and painterly palettes (Los Angeles Times)",
-   "Toward a DESIGN MUSEUM JAPAN (21_21 DESIGN SIGHT)",
-   "Trash Bags You Won’t Throw Out (Published 2013) (The New York Times)"
+   "Wardrobe Room: Dressing Steve Jobs (Exclusive Photo) (The Hollywood Reporter)",
+   "The cutting-edge of colour (SMH.com.au)",
+   "Origami, shadows, and Hello Kitty: Japanese fashion hits SAM (The Seattle Globalist)",
+   "Sarah Moon (Artnet)",
+   "The Best of the Japanese Avant-Garde (The Daily Beast)",
+   "Jasper Morrison: Please (Domus Web)"
   ],
   "Back: Jean Paul Gaultier": [
-   "theatrical exhibition the perfect showcase for catwalk's enfant terrible... (www.we-heart.com)",
-   "Top 10 Left Handers (AnOther Magazine)",
-   "Q&A: Victoria’s Secret Model Lindsay Ellingson (29Secrets)",
-   "Doutzen Kroes by Thomas Whiteside for Elle France (dscene magazine)",
-   "Haute & bothered: A favorite Michelle Obama designer faces off with an ex-staffer at bitter trial (New York Post)",
-   "Susan Schwartz: Lessons to learn from introverts (Montreal Gazette)"
+   "Squash player gives Egypt first British Open win since 1966 (Al Arabiya English)",
+   "Most Embarrassing Celebrity Breakups: Jessica Simpson and John Mayer (29Secrets)",
+   "Aubin: Demos exercises in futility (Montreal Gazette)",
+   "Yes she Cannes! Sonam Kapoor on a red carpet high (India Today)",
+   "Recreation of CBGB’s Bathroom at The Met’s PUNK: Chaos to Couture (Laughing Squid)",
+   "Interview with Canadian Model, Madison Schill (29Secrets)"
   ],
   "Back: Kiko Kostadinov": [
-   "Lupe Fiasco Models the Latest from U.S. Alteration (Hypebeast)",
-   "One Piece x New Era Japan 2013 Fall/Winter 9FIFTY (Hypebeast)",
-   "One Piece x New Era Japan 2013 Fall/Winter 9FIFTY (Hypebeast)"
+   "adidas Unveils Crazy 8 PE Colorways (Hypebeast)"
   ],
   "Back: Maison Margiela": [
-   "You'll Never Guess Where the Next Big Fashion Alexander McQueen Exhibit Will Be! (Glamour)",
-   "Perfumers reach back to the Golden Age for vintage scents (Los Angeles Times)",
-   "[Cassie Cover Shoot] Joy Ride: Ventura Blvd (VIBE.com)",
-   "King of the Jean Pool (The New York Times)",
-   "Beards make a style comeback (New York Daily News)",
-   "Insider: Inge Grognard (Dazed)"
-  ],
-  "Back: Number (N)ine": [
-   "VILLA x Timberland Limited-Edition \"Join the Movement\" Ruby Red 6\" Boot (Hypebeast)"
+   "Faceless Fashion (Dazed)",
+   "Savor the international flavor of the Mega Man 6 OST (Destructoid)",
+   "Inside The ‘Punk: Chaos To Couture’ Exhibit At The Met (The Zoe Report)",
+   "2013 Met Gala: See Beyonce, Taylor Swift, Miley Cyrus, Katy Perry + More [Pics] (PopCrush)",
+   "Gisele Bundchen, Kirsten Dunst and Emma Watson: Whose Met Gala Dress Was Skimpiest? (Us Weekly)",
+   "Miranda Kerr In Michael Kors – 2013 Met Gala (Red Carpet Fashion Awards)"
   ],
   "Back: Raf Simons": [
-   "Dior Documentary To Debut (British Vogue)",
-   "Brahim Zaibat by Douglas Friedman for La Maison Simons (dscene magazine)",
-   "Editor's picks – fashion's key trends explained: men's sportswear (The Guardian)",
-   "Marion Cotillard returns for new Lady Dior campaign (LUXUO)",
-   "Dior's new woman cuts a colourful, modern dash in Paris (The Guardian)",
-   "At Louis Vuitton, Young Designers Have Stars in Their Eyes (The New York Times Web Archive)"
+   "New Shoe Designer Joins Raf's Dior Team (British Vogue)",
+   "Minimalism in fashion is dead – long live maximalism (The Guardian)",
+   "Weekend Must: Visit Dover Street Market New York (The Cut)",
+   "Men’s Winter 2013 Fashion Trend: 1970s-Inspired Party Wear (FashionBeans)",
+   "Voo (Time Out Worldwide)",
+   "Jayson Hindley: Q&A (www.clashmusic.com)"
   ],
   "Back: Ralph Lauren": [
-   "15 Billionaires Who Were Once Dirt Poor (Business Insider)",
-   "And to All a Good Light (Robb Report)",
-   "The tuxedo is one menswear look that never goes out of style (The Denver Post)",
-   "\"American Psycho\" musical looks like a bloody hit (CBS News)",
-   "Video: Holiday Style at Rockefeller Center (The New York Times)",
-   "Battle of the Search Engines: Google and Bing Differ on Most-Searched Fashion Brands of 2013 (The Hollywood Reporter)"
+   "Throwback Thursday: Welcome Back the Polo Bear Sweater (GQ)",
+   "What's The Difference Between 'Classic' and 'Boring' In Fashion? (Bustle)",
+   "New York Fashion Week: Seventh Avenue hit-makers (Palm Beach Daily News)",
+   "T Fall Men’s Fashion (The New York Times)",
+   "Photos: Emmys red-carpet fashions (The Columbus Dispatch)",
+   "Emmys 2013: Blue dresses gracing the red carpet (Los Angeles Times)"
   ],
   "Back: Rick Owens": [
-   "Michele Lamy Daughter - Scarlett Rouge (Refinery29)",
-   "T HOLIDAY (The New York Times)",
-   "The 10 best fashion moments of 2013 (New York Post)",
-   "The best and worst looks in fashion for 2013 (New York Daily News)",
-   "‘The Hunger Games: Catching Fire’ fashion (Financial Times)",
-   "In Store | In London, a Cult Fashion Boutique With Lofty Aspirations (The New York Times Web Archive)"
+   "The five-step guide to step (Dazed)",
+   "Paris Doesn’t Need a Sideshow (Published 2013) (The New York Times)",
+   "Power to Women (Published 2013) (The New York Times)",
+   "This joyous performance will do more for fashion's health than Femen stunts | Bertie Brandes (The Guardian)",
+   "Drake featuring Kanye West, Diddy & Crew (Coveteur)",
+   "JYJ’s Junsu for Marie Claire Korea (hellokpop)"
   ],
   "Back: Undercover": [
-   "The BBC’s John Sweeney on North Korea’s zombie gods (Religion News Service)",
-   "Dairy industry leaders decry video showing abuse of cows (Milwaukee Journal Sentinel)",
-   "Massage Heights COO on This Week's 'Undercover Boss' (Patch)",
-   "Undercover Boss - Interview with Nikita (Massage Heights) (Yahoo)",
-   "To the players in Abscam, the real-life ‘American Hustle,’ the bribes now seem quaint (The Washington Post)",
-   "Gardener BB by Michael Lau at GumGumGum (Hypebeast)"
+   "Paris Doesn’t Need a Sideshow (Published 2013) (The New York Times)",
+   "NY retailing ‘Boss’ goes ‘Undercover’ on CBS (New York Post)",
+   "Cops: Man Sold Crack to Undercover Officer Twice (Patch)",
+   "Police whistleblower denied immunity from prosecution (The Guardian)",
+   "In Paris, ‘Time of Rage’ (Published 2013) (The New York Times)",
+   "ATF's cigarette stings had 'serious lack of oversight,' audit finds (Milwaukee Journal Sentinel)"
   ],
   "Back: Yohji Yamamoto": [
-   "Front Row Watch: Kanye West, Will Smith Hit Men’s Paris Fashion Week (The Hollywood Reporter)",
-   "adidas Stan Smith (2014) (Sneaker Freaker)",
-   "Why don’t more men wear skirts? (The Conversation)",
-   "Kanye Stood Up Deepak Chopra (Vulture)",
-   "The year in fashion (Dazed)",
-   "The 10 Best adidas Releases of 2013 (Complex)"
+   "Rei Kawakubo Says a Lot With Nothing (Published 2013) (The New York Times)",
+   "Justin Bieber shows off mustache, throwback hairstyle at New York Fashion Week (New York Daily News)",
+   "Shopping for the Soul of A$AP Ferg (VICE)",
+   "Jin Akihiro Woodworks KIKISA Y's Coffee JINCUP (Hypebeast)",
+   "Adidas Gains on Nike in China By Balancing Performance With Fashion (Ad Age)",
+   "Full beards make style comeback in France (Yahoo News Singapore)"
   ],
   "Bing: Ann Demeulemeester": [
    "Stefano Gallici (The Business of Fashion)"
   ],
-  "Bing: Balenciaga": [
-   "Destroying your Balenciaga bag on TikTok is futile — the viral protest method may gain TikTokers followers, but it isn't changing how brands behave (Yahoo)",
-   "Meghan Markle, Anne Hathaway show up for Paris debut of fashion’s great romantic (CNN)"
-  ],
   "Bing: Boris Bidjan Saberi": [
    "Solomon taps a German tactical whiz for this sleek waterproof sneaker boot (Inverse)"
-  ],
-  "Bing: Calvin Klein 205W39NYC": [
-   "Calvin Klein abandonne la mode haut de gamme (LaPresse)"
   ],
   "Bing: Comme des Garçons": [
    "Kylie Jenner gets in ‘Dune: Part 3’ spirit with tied-together designer look (Page Six)"
@@ -153861,8 +154283,11 @@
    "nonnative y Guidi han sacado unas botas que parecen Timberland, pero son más cool (GQ España)"
   ],
   "Bing: Issey Miyake": [
-   "Zendaya leans into understated elegance for her 'Dune: Part Three' press tour (Fashion Times on MSN)",
-   "Confused by the iPhone Pocket? That’s by Design. (nytimes.com)"
+   "Zendaya and 'Dune: Part Three' Ladies Go Designer on SiriusXM (Women's Wear Daily on MSN)",
+   "When your first fashion show is a smash hit, how do you follow up? (CNN)"
+  ],
+  "Bing: Jean Paul Gaultier": [
+   "7 best men’s fragrance launches from November 2026, including Dolce & Gabbana, Armani and more (T3 on MSN)"
   ],
   "Bing: Kiko Kostadinov": [
    "Fashion’s Last Great Weirdo (nytimes.com)",
@@ -153881,24 +154306,28 @@
   "Bing: Soshiotsuki": [
    "Subtle Suiting Is Back on Top—Meet the 2025 LVMH Prize Winner (ELLE)",
    "The Cult Japanese Suit Brand That’s Carrying On Armani’s Legacy (Esquire)",
-   "Emma D’Arcy Just Brought This Japanese Menswear Darling to Its First Red Carpet (GQ)",
-   "Asics’s Retro Lifestyle Sneaker Gets a Gorgeous Upgrade (gearpatrol)",
+   "Emma D'Arcy took this menswear brand to its first red-carpet event (British GQ)",
    "Men’s Style Gets Colorful and Strange (nytimes.com)",
-   "Inside ASICS’ Kinetic Playscape at Milan Design Week 2026 (Hypebeast)"
+   "Inside ASICS’ Kinetic Playscape at Milan Design Week 2026 (Hypebeast)",
+   "Subtle Suiting Is Back On Top - Meet the 2025 LVMH Prize Winner (ELLE)"
   ],
   "Bing: Undercover": [
    "Nike Gyakusou: Everything you need to know about the 2026 collection (Complex on MSN)",
    "Nike's Gyakusou Comeback Will Hit Alphafly 4, Vomero Plus in December (Women's Wear Daily on MSN)",
    "GU and Undercover Unveil New Clothing Line UG (Yahoo)",
+   "What Was NOWHERE? | In 1993, Urahara Began in a Single Harajuku Shop Divided by a Fence (note)",
    "Designer apologizes for using live butterflies in ‘terrarium’ dresses (CNN)"
+  ],
+  "Bing: Yohji Yamamoto": [
+   "A Jewelry Designer Gets Some Respect (nytimes.com)"
   ],
   "News: Ann Demeulemeester": [
    "Ann Demeulemeester Modest Flared Jeans in Natural for Men (Lyst)",
    "Ann Demeulemeester Noelia Ankle Boots in Black (Lyst)",
    "Ann Demeulemeester Lora Lace-Up Ankle Boots in Black (Lyst)",
+   "Grammy-Winning Rock Legend Makes Runway Debut at 53 (Yahoo)",
    "Josh Homme Makes His Fashion Runway Debut at Paris Fashion Week (Blunt Magazine)",
-   "Jennie Mixes Feathers, Leather and Biker Boots at Lollapalooza (Yahoo)",
-   "Ann Demeulemeester Halli Sneakers in Black for Men (Lyst)"
+   "Jennie Mixes Feathers, Leather and Biker Boots at Lollapalooza (Yahoo)"
   ],
   "News: Balenciaga": [
    "6 Christmas gift ideas for seasoned travellers (South China Morning Post)",
@@ -153906,7 +154335,7 @@
    "The Anti-It bag that became a global icon turns 25 (Vogue Adria)",
    "Nicole Richie’s Daughter Kate, 18, Recreates Her Paparazzi Photos (People.com)",
    "The Margaux May Be Discontinued, But It-Girls Have Found Their Next Cult Bag (Who What Wear)",
-   "From Mary-Kate to Sarah Pidgeon, This Is the Designer Bag It Girls Haven't Stopped Wearing (Who What Wear)"
+   "What’s the Point of Couture? (The Cut)"
   ],
   "News: Boris Bidjan Saberi": [
    "Heikki Salonen and Salomon on the Brand’s Next Chapter (Hypebeast)",
@@ -153922,11 +154351,11 @@
   ],
   "News: Carol Christian Poell": [
    "Carol Christian Poell Arthrosic Leather Jacket in Black for Men (Lyst)",
-   "If Mad Max started a luxury fashion label, it would look like the work of these designers (qz.com)",
    "Carol Christian Poell Prosthetic Leather Jacket in Gray (Lyst)",
+   "If Mad Max started a luxury fashion label, it would look like the work of these designers (qz.com)",
    "Fashion’s Darker Side Comes to the Fore — Again (WWD)",
    "Devil May Cry 5’s Character Designs Were Influenced By High End Fashion (GamingBolt)",
-   "Nicholas Julitta (Dazed)"
+   "Carol Christian Poell Perforated Leather Dress in Black (Lyst)"
   ],
   "News: Comme des Garçons": [
    "Hunter Schafer Revives Her Future Noir Style for 'Blade Runner 2099' (WWD)",
@@ -153954,16 +154383,16 @@
   "News: Issey Miyake": [
    "This Designer’s Good-Luck Charm: Floral Socks (The New York Times)",
    "Homme Plissé Issey Miyake Pleated Hoodie in Gray for Men (Lyst)",
-   "Orbit pleated shawl in multicoloured - Pleats Please Issey Miyake (Mytheresa)",
    "Zendaya and Timothée Chalamet Have Arrakis in Mind for the ‘Dune: Part Three’ Press Tour (Red Carpet Fashion Awards)",
    "Zendaya and More Kick Off 'Dune: Part Three' Press Tour in Style (WWD)",
-   "Zendaya & Timothée Chalamet Are Coordinating Again (W Magazine)"
+   "Zendaya & Timothée Chalamet Are Coordinating Again (W Magazine)",
+   "“Children Love Beautiful Things Just Like Adults Do”: An Interview With the Montessori School Head Teacher on Going Viral for Its Style (Vogue)"
   ],
   "News: Jean Paul Gaultier": [
    "Zendaya's Custom 'Dune' Dress Held a Mirror Up to the Paparazzi (W Magazine)",
    "Zendaya kicks off ‘Dune: Part 3’ press tour with a pair of wild couture looks (Page Six)",
-   "Who Was Your Best Dressed This Week? (Red Carpet Fashion Awards)",
    "Zendaya’s Two Takes on Arrakis at the ‘Dune: Part Three’ Premiere (Red Carpet Fashion Awards)",
+   "Who Was Your Best Dressed This Week? (Red Carpet Fashion Awards)",
    "The 'Dune: Part Three' Cast Dresses for Arrakis in Los Angeles (L'Officiel Philippines)",
    "‘Pride and Prejudice’ Premiere: A Regency-Inspired Red Carpet (Red Carpet Fashion Awards)"
   ],
@@ -154018,11 +154447,11 @@
   ],
   "News: Soshiotsuki": [
    "Asics’s Retro Lifestyle Sneaker Gets a Gorgeous Upgrade (Gear Patrol)",
+   "Men’s Style Gets Colorful and Strange (The New York Times)",
    "Only 50 Pairs of Feet Will Ever Wear These Perfect Asics (Highsnobiety)",
    "Emma D’Arcy Just Brought This Japanese Menswear Darling to Its First Red Carpet (GQ)",
    "What Does Masculinity Mean in 2026? (The Business of Fashion)",
-   "Inside ASICS’ Kinetic Playscape at Milan Design Week 2026 (Hypebeast)",
-   "Asics Made This Classic Sneaker Into a Rare Collector's Item (GQ Middle East)"
+   "Inside ASICS’ Kinetic Playscape at Milan Design Week 2026 (Hypebeast)"
   ],
   "News: Undercover": [
    "Undercover (FashionNetwork France)",
@@ -154063,28 +154492,28 @@
  ],
  "sources": {
   "A Continuous Lean": "10 read, 0 new",
-  "Back: Ann Demeulemeester": "2013-07: 7 read, 0 new; 2013-06: 10 read, 2 new; 2013-05: 2 read, 0 new",
-  "Back: Balenciaga": "2013-07: 17 read, 9 new; 2013-06: error 429; 2013-05: 12 read, 4 new",
-  "Back: Boris Bidjan Saberi": "2013-07: error 429; 2013-06: 3 read, 0 new; 2013-05: 0 read, 0 new",
-  "Back: Calvin Klein 205W39NYC": "2013-08: 0 read, 0 new; 2013-07: 0 read, 0 new; 2013-06: 0 read, 0 new",
-  "Back: Carol Christian Poell": "2013-07: 0 read, 0 new; 2013-06: 0 read, 0 new; 2013-05: 0 read, 0 new",
-  "Back: Comme des Garçons": "2013-12: 10 read, 1 new; 2013-11: 4 read, 0 new; 2013-10: 11 read, 5 new",
-  "Back: Guidi": "2013-04: 0 read, 0 new; 2013-03: 0 read, 0 new; 2013-02: 0 read, 0 new",
-  "Back: Helmut Lang": "2013-10: 9 read, 0 new; 2013-09: 9 read, 3 new; 2013-08: 10 read, 0 new",
-  "Back: Issey Miyake": "2013-11: 4 read, 2 new; 2013-10: 6 read, 0 new; 2013-09: 3 read, 2 new",
-  "Back: Jean Paul Gaultier": "2013-08: 10 read, 0 new; 2013-07: 12 read, 10 new; 2013-06: 8 read, 1 new",
-  "Back: Julius": "2013-08: 0 read, 0 new; 2013-07: 0 read, 0 new; 2013-06: 1 read, 0 new",
-  "Back: Kiko Kostadinov": "2013-10: 2 read, 0 new; 2013-09: 1 read, 0 new; 2013-08: 0 read, 0 new",
-  "Back: Maison Margiela": "2013-10: 10 read, 7 new; 2013-09: 21 read, 19 new; 2013-08: 10 read, 3 new",
-  "Back: Number (N)ine": "2013-11: 1 read, 0 new; 2013-10: 1 read, 0 new; 2013-09: 0 read, 0 new",
-  "Back: Raf Simons": "2014-03: 10 read, 5 new; 2014-02: 9 read, 4 new; 2014-01: 19 read, 16 new",
-  "Back: Ralph Lauren": "2013-12: 34 read, 3 new; 2013-11: 30 read, 5 new; 2013-10: 36 read, 21 new",
-  "Back: Rick Owens": "2013-12: 9 read, 5 new; 2013-11: 9 read, 4 new; 2013-10: 10 read, 3 new",
-  "Back: Soshiotsuki": "2013-07: 0 read, 0 new; 2013-06: 0 read, 0 new; 2013-05: 0 read, 0 new",
-  "Back: Undercover": "2013-12: 16 read, 0 new; 2013-11: 25 read, 2 new; 2013-10: 19 read, 2 new",
-  "Back: Yohji Yamamoto": "2014-01: 10 read, 5 new; 2013-12: 5 read, 1 new; 2013-11: 10 read, 3 new",
+  "Back: Ann Demeulemeester": "2013-04: 10 read, 1 new; 2013-03: 4 read, 1 new; 2013-02: 10 read, 5 new",
+  "Back: Balenciaga": "2013-06: 19 read, 10 new; 2013-05: 11 read, 3 new; 2013-04: 12 read, 9 new",
+  "Back: Boris Bidjan Saberi": "2013-07: 0 read, 0 new; 2013-06: 3 read, 0 new; 2013-05: 0 read, 0 new",
+  "Back: Calvin Klein 205W39NYC": "2013-05: 0 read, 0 new; 2013-04: 0 read, 0 new; 2013-03: 0 read, 0 new",
+  "Back: Carol Christian Poell": "2013-04: 0 read, 0 new; 2013-03: 0 read, 0 new; 2013-02: 0 read, 0 new",
+  "Back: Comme des Garçons": "2013-09: 16 read, 10 new; 2013-08: 11 read, 2 new; 2013-07: 8 read, 1 new",
+  "Back: Guidi": "2013-01: 0 read, 0 new; 2012-12: 0 read, 0 new; 2012-11: 0 read, 0 new",
+  "Back: Helmut Lang": "2013-07: 10 read, 0 new; 2013-06: 8 read, 2 new; 2013-05: 8 read, 1 new",
+  "Back: Issey Miyake": "2013-08: 3 read, 1 new; 2013-07: 2 read, 1 new; 2013-06: 5 read, 2 new",
+  "Back: Jean Paul Gaultier": "2013-05: 9 read, 1 new; 2013-04: 10 read, 4 new; 2013-03: 11 read, 10 new",
+  "Back: Julius": "2013-05: 0 read, 0 new; 2013-04: 0 read, 0 new; 2013-03: 0 read, 0 new",
+  "Back: Kiko Kostadinov": "2013-07: 1 read, 0 new; 2013-06: 0 read, 0 new; 2013-05: 0 read, 0 new",
+  "Back: Maison Margiela": "2013-07: 11 read, 10 new; 2013-06: 11 read, 8 new; 2013-05: 9 read, 5 new",
+  "Back: Number (N)ine": "2013-08: 1 read, 0 new; 2013-07: 0 read, 0 new; 2013-06: 0 read, 0 new",
+  "Back: Raf Simons": "2013-12: 9 read, 1 new; 2013-11: 10 read, 0 new; 2013-10: 8 read, 2 new",
+  "Back: Ralph Lauren": "2013-09: 36 read, 16 new; 2013-08: 30 read, 18 new; 2013-07: 26 read, 6 new",
+  "Back: Rick Owens": "2013-09: 24 read, 20 new; 2013-08: 2 read, 1 new; 2013-07: 7 read, 4 new",
+  "Back: Soshiotsuki": "2013-04: 0 read, 0 new; 2013-03: 0 read, 0 new; 2013-02: 0 read, 0 new",
+  "Back: Undercover": "2013-09: 24 read, 2 new; 2013-08: 13 read, 0 new; 2013-07: 13 read, 1 new",
+  "Back: Yohji Yamamoto": "2013-10: 8 read, 8 new; 2013-09: 9 read, 6 new; 2013-08: 9 read, 3 new",
   "Bing: Ann Demeulemeester": "14 read, 0 new",
-  "Bing: Balenciaga": "14 read, 1 new",
+  "Bing: Balenciaga": "14 read, 0 new",
   "Bing: Boris Bidjan Saberi": "10 read, 0 new",
   "Bing: Calvin Klein 205W39NYC": "14 read, 0 new",
   "Bing: Carol Christian Poell": "2 read, 0 new",
@@ -154092,24 +154521,24 @@
   "Bing: Guidi": "5 read, 0 new",
   "Bing: Helmut Lang": "14 read, 0 new",
   "Bing: Issey Miyake": "14 read, 0 new",
-  "Bing: Jean Paul Gaultier": "14 read, 1 new",
+  "Bing: Jean Paul Gaultier": "13 read, 0 new",
   "Bing: Julius": "3 read, 0 new",
   "Bing: Kiko Kostadinov": "14 read, 0 new",
   "Bing: Maison Margiela": "14 read, 0 new",
   "Bing: Number (N)ine": "4 read, 0 new",
-  "Bing: Raf Simons": "11 read, 0 new",
+  "Bing: Raf Simons": "13 read, 0 new",
   "Bing: Ralph Lauren": "14 read, 0 new",
-  "Bing: Rick Owens": "14 read, 1 new",
-  "Bing: Soshiotsuki": "14 read, 0 new",
-  "Bing: Undercover": "14 read, 1 new",
-  "Bing: Yohji Yamamoto": "14 read, 1 new",
+  "Bing: Rick Owens": "14 read, 0 new",
+  "Bing: Soshiotsuki": "14 read, 1 new",
+  "Bing: Undercover": "14 read, 0 new",
+  "Bing: Yohji Yamamoto": "14 read, 0 new",
   "British GQ": "50 read, 0 new",
   "British Vogue": "50 read, 0 new",
   "Dazed": "15 read, 0 new",
   "Dezeen": "50 read, 0 new",
   "Elle": "50 read, 0 new",
   "Esquire": "50 read, 0 new",
-  "FASHIONSNAP": "53 read, 0 new",
+  "FASHIONSNAP": "9 read, 0 new",
   "Fashionista": "50 read, 0 new",
   "Fucking Young!": "10 read, 0 new",
   "GQ": "30 read, 0 new",
@@ -154123,26 +154552,26 @@
   "Interview": "20 read, 0 new",
   "Ivy Style": "8 read, 0 new",
   "Link previews": "0 pages read, 0 images",
-  "News: Ann Demeulemeester": "100 read, 1 new",
-  "News: Balenciaga": "100 read, 2 new",
+  "News: Ann Demeulemeester": "100 read, 0 new",
+  "News: Balenciaga": "100 read, 0 new",
   "News: Boris Bidjan Saberi": "100 read, 0 new",
   "News: Calvin Klein 205W39NYC": "100 read, 0 new",
   "News: Carol Christian Poell": "16 read, 0 new",
   "News: Comme des Garçons": "100 read, 1 new",
   "News: Guidi": "49 read, 0 new",
   "News: Helmut Lang": "100 read, 0 new",
-  "News: Issey Miyake": "100 read, 1 new",
+  "News: Issey Miyake": "100 read, 0 new",
   "News: Jean Paul Gaultier": "100 read, 0 new",
   "News: Julius": "43 read, 0 new",
-  "News: Kiko Kostadinov": "100 read, 0 new",
+  "News: Kiko Kostadinov": "100 read, 1 new",
   "News: Maison Margiela": "100 read, 0 new",
-  "News: Number (N)ine": "100 read, 1 new",
-  "News: Raf Simons": "100 read, 1 new",
+  "News: Number (N)ine": "100 read, 0 new",
+  "News: Raf Simons": "100 read, 0 new",
   "News: Ralph Lauren": "100 read, 0 new",
-  "News: Rick Owens": "100 read, 1 new",
-  "News: Soshiotsuki": "100 read, 0 new",
-  "News: Undercover": "100 read, 1 new",
-  "News: Yohji Yamamoto": "100 read, 1 new",
+  "News: Rick Owens": "100 read, 0 new",
+  "News: Soshiotsuki": "99 read, 0 new",
+  "News: Undercover": "100 read, 0 new",
+  "News: Yohji Yamamoto": "100 read, 0 new",
   "Nice Kicks": "10 read, 0 new",
   "Office": "10 read, 0 new",
   "PAPER": "30 read, 0 new",
