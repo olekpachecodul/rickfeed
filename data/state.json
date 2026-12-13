@@ -9579,7 +9579,7 @@
    "first_seen": "2026-06-16T00:11:08+00:00",
    "last_seen": "2026-12-13",
    "price": 29521.0,
-   "sold": false
+   "sold": true
   },
   "ann|Ragtag|https://ragtag-global.com/products/9488343892227": {
    "category": "Other",
@@ -9597,7 +9597,7 @@
    "first_seen": "2026-06-22T22:53:33+00:00",
    "last_seen": "2026-12-13",
    "price": 56537.0,
-   "sold": false
+   "sold": true
   },
   "ann|Ragtag|https://ragtag-global.com/products/9498280296707": {
    "category": "Tops",
@@ -9696,7 +9696,7 @@
    "first_seen": "2026-08-30T00:01:02+00:00",
    "last_seen": "2026-12-13",
    "price": 18888.0,
-   "sold": false
+   "sold": true
   },
   "ann|Ragtag|https://ragtag-global.com/products/9617634230531": {
    "category": "Other",
@@ -9741,7 +9741,7 @@
    "first_seen": "2026-09-15T00:17:43+00:00",
    "last_seen": "2026-12-13",
    "price": 52740.0,
-   "sold": true
+   "sold": false
   },
   "ann|Ragtag|https://ragtag-global.com/products/9677962772739": {
    "category": "Other",
@@ -9752,7 +9752,7 @@
    "first_seen": "2026-09-21T23:32:14+00:00",
    "last_seen": "2026-12-13",
    "price": 17803.0,
-   "sold": true
+   "sold": false
   },
   "ann|Ragtag|https://ragtag-global.com/products/9721891684611": {
    "category": "Tops",
@@ -9860,7 +9860,7 @@
    "first_seen": "2026-11-20T01:00:19+00:00",
    "last_seen": "2026-12-13",
    "price": 41999.0,
-   "sold": true
+   "sold": false
   },
   "ann|Ragtag|https://ragtag-global.com/products/9824326516995": {
    "category": "Other",
@@ -16927,7 +16927,7 @@
    "first_seen": "2026-12-04T23:29:40+00:00",
    "last_seen": "2026-12-13",
    "price": 349.9,
-   "sold": false
+   "sold": true
   },
   "balenciaga|2nd Street|https://ec.2ndstreetusa.com/products/15413322711149": {
    "category": "Footwear",
@@ -28866,10 +28866,12 @@
    "colours": [
     "Blue"
    ],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 159.9,
    "first_run": 0,
    "first_seen": "2026-07-23T19:10:44+00:00",
    "last_seen": "2026-12-13",
-   "price": 159.9,
+   "price": 149.9,
    "sold": false
   },
   "balenciaga|2nd Street|https://ec.2ndstreetusa.com/products/8171014389869": {
@@ -40496,6 +40498,28 @@
    "first_seen": "2026-12-11T20:13:00+00:00",
    "last_seen": "2026-12-13",
    "price": 576.0,
+   "sold": false
+  },
+  "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/11569234608470": {
+   "category": "Bottoms",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 168.0,
+   "sold": false
+  },
+  "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/11569234968918": {
+   "category": "Bottoms",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 194.0,
    "sold": false
   },
   "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/9171695829334": {
@@ -66135,7 +66159,7 @@
    "first_seen": "2026-10-28T00:55:59+00:00",
    "last_seen": "2026-12-13",
    "price": 350.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Luke's|https://lukes.store/products/15388841410864": {
    "category": "Footwear",
@@ -75482,7 +75506,7 @@
    "colours": [],
    "first_run": 0,
    "first_seen": "2026-02-07T23:39:51+00:00",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "price": 47966.0,
    "sold": false
   },
@@ -76321,7 +76345,7 @@
    "first_seen": "2026-03-23T11:42:56+00:00",
    "last_seen": "2026-12-13",
    "price": 95815.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9344049643779": {
    "category": "Other",
@@ -76384,7 +76408,7 @@
    "first_seen": "2026-03-26T22:51:10+00:00",
    "last_seen": "2026-12-13",
    "price": 39069.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9348090659075": {
    "category": "Footwear",
@@ -76695,10 +76719,12 @@
   "balenciaga|Ragtag|https://ragtag-global.com/products/9362268127491": {
    "category": "Bottoms",
    "colours": [],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 61420.0,
    "first_run": 0,
    "first_seen": "2026-04-08T23:02:37+00:00",
    "last_seen": "2026-12-13",
-   "price": 61420.0,
+   "price": 50353.0,
    "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9362285625603": {
@@ -76708,7 +76734,7 @@
    "first_seen": "2026-04-08T23:12:40+00:00",
    "last_seen": "2026-12-13",
    "price": 49160.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9364262420739": {
    "category": "Tops",
@@ -77014,7 +77040,7 @@
    "first_seen": "2026-04-28T21:41:49+00:00",
    "last_seen": "2026-12-13",
    "price": 166774.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9384905343235": {
    "category": "Tops",
@@ -77403,7 +77429,7 @@
    "first_seen": "2026-05-14T23:53:42+00:00",
    "last_seen": "2026-12-13",
    "price": 40588.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9411198943491": {
    "category": "Footwear",
@@ -77673,7 +77699,7 @@
    "first_seen": "2026-05-24T00:00:59+00:00",
    "last_seen": "2026-12-13",
    "price": 166774.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9443406020867": {
    "category": "Tops",
@@ -78215,7 +78241,7 @@
    "first_seen": "2026-06-16T12:25:43+00:00",
    "last_seen": "2026-12-13",
    "price": 248800.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9489299407107": {
    "category": "Bottoms",
@@ -78944,7 +78970,7 @@
    "first_seen": "2026-07-09T23:40:38+00:00",
    "last_seen": "2026-12-13",
    "price": 14982.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9534211981571": {
    "category": "Bags & accessories",
@@ -79189,7 +79215,7 @@
    "first_seen": "2026-07-21T22:33:58+00:00",
    "last_seen": "2026-12-13",
    "price": 34838.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9558018883843": {
    "category": "Tops",
@@ -79864,7 +79890,7 @@
    "first_seen": "2026-08-19T22:53:28+00:00",
    "last_seen": "2026-12-13",
    "price": 166774.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9602165506307": {
    "category": "Other",
@@ -80971,10 +80997,12 @@
   "balenciaga|Ragtag|https://ragtag-global.com/products/9662674600195": {
    "category": "Tops",
    "colours": [],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 35814.0,
    "first_run": 0,
    "first_seen": "2026-09-17T23:37:05+00:00",
    "last_seen": "2026-12-13",
-   "price": 35814.0,
+   "price": 29738.0,
    "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9662680072451": {
@@ -81433,7 +81461,7 @@
    "first_seen": "2026-09-30T00:16:27+00:00",
    "last_seen": "2026-12-13",
    "price": 71402.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9708128174339": {
    "category": "Tops",
@@ -81946,7 +81974,7 @@
    "first_seen": "2026-10-10T23:51:08+00:00",
    "last_seen": "2026-12-13",
    "price": 27677.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9723157250307": {
    "category": "Footwear",
@@ -82443,7 +82471,7 @@
    "first_seen": "2026-10-22T23:23:14+00:00",
    "last_seen": "2026-12-13",
    "price": 39069.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9746906218755": {
    "category": "Other",
@@ -83208,12 +83236,12 @@
   "balenciaga|Ragtag|https://ragtag-global.com/products/9792903807235": {
    "category": "Other",
    "colours": [],
-   "drop_at": "2026-11-30T08:59:19+00:00",
-   "drop_from": 49160.0,
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 42541.0,
    "first_run": 0,
    "first_seen": "2026-11-09T00:14:04+00:00",
    "last_seen": "2026-12-13",
-   "price": 42541.0,
+   "price": 37225.0,
    "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9792912523523": {
@@ -83499,7 +83527,7 @@
    "first_seen": "2026-11-13T22:50:50+00:00",
    "last_seen": "2026-12-13",
    "price": 15416.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9804480577795": {
    "category": "Tops",
@@ -83717,7 +83745,7 @@
    "first_seen": "2026-11-18T02:58:10+00:00",
    "last_seen": "2026-12-13",
    "price": 18129.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9814338306307": {
    "category": "Outerwear",
@@ -83776,10 +83804,12 @@
   "balenciaga|Ragtag|https://ragtag-global.com/products/9819182924035": {
    "category": "Footwear",
    "colours": [],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 50353.0,
    "first_run": 1,
    "first_seen": "2026-11-19T18:40:27+00:00",
    "last_seen": "2026-12-13",
-   "price": 50353.0,
+   "price": 44169.0,
    "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9819607761155": {
@@ -83866,10 +83896,12 @@
   "balenciaga|Ragtag|https://ragtag-global.com/products/9822492688643": {
    "category": "Footwear",
    "colours": [],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 95815.0,
    "first_run": 1,
    "first_seen": "2026-11-20T23:11:36+00:00",
    "last_seen": "2026-12-13",
-   "price": 95815.0,
+   "price": 82361.0,
    "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9822492754179": {
@@ -83884,10 +83916,12 @@
   "balenciaga|Ragtag|https://ragtag-global.com/products/9822499733763": {
    "category": "Footwear",
    "colours": [],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 63915.0,
    "first_run": 1,
    "first_seen": "2026-11-20T23:11:36+00:00",
    "last_seen": "2026-12-13",
-   "price": 63915.0,
+   "price": 55236.0,
    "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9822499832067": {
@@ -83960,7 +83994,7 @@
    "first_seen": "2026-11-21T23:58:15+00:00",
    "last_seen": "2026-12-13",
    "price": 178491.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9824166838531": {
    "category": "Tops",
@@ -85103,7 +85137,7 @@
    "first_seen": "2026-12-08T10:49:12+00:00",
    "last_seen": "2026-12-13",
    "price": 44169.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9874591449347": {
    "category": "Tops",
@@ -108890,12 +108924,12 @@
    "colours": [
     "Blue"
    ],
-   "drop_at": "2026-11-30T08:59:19+00:00",
-   "drop_from": 248.0,
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 275.0,
    "first_run": 0,
    "first_seen": "2026-07-11T01:00:25+00:00",
    "last_seen": "2026-12-13",
-   "price": 275.0,
+   "price": 220.0,
    "sold": false
   },
   "bbs|DRIEW|https://driewgarments.com/products/7974614270030": {
@@ -109117,12 +109151,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-11-30T08:59:19+00:00",
-   "drop_from": 536.0,
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 630.0,
    "first_run": 0,
    "first_seen": "2026-09-01T02:50:16+00:00",
    "last_seen": "2026-12-13",
-   "price": 630.0,
+   "price": 570.0,
    "sold": false
   },
   "bbs|DRIEW|https://driewgarments.com/products/8053639741518": {
@@ -109331,12 +109365,12 @@
    "colours": [
     "Red"
    ],
-   "drop_at": "2026-11-30T08:59:19+00:00",
+   "drop_at": "2026-12-13T16:15:39+00:00",
    "drop_from": 380.0,
    "first_run": 0,
    "first_seen": "2026-10-19T23:57:27+00:00",
    "last_seen": "2026-12-13",
-   "price": 380.0,
+   "price": 370.0,
    "sold": false
   },
   "bbs|DRIEW|https://driewgarments.com/products/8155212283982": {
@@ -114295,6 +114329,17 @@
    "first_seen": "2026-11-25T09:46:37+00:00",
    "last_seen": "2026-12-13",
    "price": 5024.0,
+   "sold": false
+  },
+  "ccp|DolceVitaHub|https://dolcevitahub.com/products/11569661870422": {
+   "category": "Outerwear",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 3015.0,
    "sold": false
   },
   "ccp|DolceVitaHub|https://dolcevitahub.com/products/9531572191574": {
@@ -120976,7 +121021,7 @@
    "first_seen": "2026-04-30T18:28:43+00:00",
    "last_seen": "2026-12-13",
    "price": 39.9,
-   "sold": false
+   "sold": true
   },
   "cdg|2nd Street|https://ec.2ndstreetusa.com/products/7841366442093": {
    "category": "Footwear",
@@ -122483,10 +122528,12 @@
    "colours": [
     "Black"
    ],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 79.9,
    "first_run": 0,
    "first_seen": "2026-06-03T20:34:55+00:00",
    "last_seen": "2026-12-13",
-   "price": 79.9,
+   "price": 69.9,
    "sold": false
   },
   "cdg|2nd Street|https://ec.2ndstreetusa.com/products/8105643638893": {
@@ -143861,6 +143908,17 @@
    "price": 600.0,
    "sold": false
   },
+  "cdg|Good Good Vintage|https://goodgoodvintage.com/products/16051345949045": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 350.0,
+   "sold": false
+  },
   "cdg|Groupie|https://groupie.store/products/15401260318953": {
    "category": "Outerwear",
    "colours": [
@@ -151843,6 +151901,17 @@
    "first_seen": "2026-12-06T19:31:40+00:00",
    "last_seen": "2026-12-13",
    "price": 265.0,
+   "sold": false
+  },
+  "cdg|Japonista|https://japonista.com/products/10883335061797": {
+   "category": "Outerwear",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 11880.0,
    "sold": false
   },
   "cdg|Justin Reed|https://justinreed.com/products/10059588043066": {
@@ -169452,10 +169521,12 @@
   "cdg|Ragtag|https://ragtag-global.com/products/9814356459779": {
    "category": "Footwear",
    "colours": [],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 33210.0,
    "first_run": 1,
    "first_seen": "2026-11-18T02:58:10+00:00",
    "last_seen": "2026-12-13",
-   "price": 33210.0,
+   "price": 29087.0,
    "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9814361047299": {
@@ -169514,7 +169585,7 @@
    "first_seen": "2026-11-18T11:29:54+00:00",
    "last_seen": "2026-12-13",
    "price": 14982.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9818980581635": {
    "category": "Outerwear",
@@ -170600,7 +170671,7 @@
    "first_seen": "2026-11-21T04:03:34+00:00",
    "last_seen": "2026-12-13",
    "price": 42541.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9822605181187": {
    "category": "Outerwear",
@@ -171085,7 +171156,7 @@
    "first_seen": "2026-11-21T23:58:15+00:00",
    "last_seen": "2026-12-13",
    "price": 20516.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9824342769923": {
    "category": "Bottoms",
@@ -171406,7 +171477,7 @@
    "first_seen": "2026-11-23T01:35:24+00:00",
    "last_seen": "2026-12-13",
    "price": 21709.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9825065468163": {
    "category": "Tops",
@@ -172595,7 +172666,7 @@
    "first_seen": "2026-11-26T02:29:41+00:00",
    "last_seen": "2026-12-13",
    "price": 41999.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9831978860803": {
    "category": "Tops",
@@ -173443,7 +173514,7 @@
    "first_seen": "2026-11-29T01:35:41+00:00",
    "last_seen": "2026-12-13",
    "price": 13897.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9843017679107": {
    "category": "Tops",
@@ -173802,7 +173873,7 @@
    "first_seen": "2026-12-01T11:10:08+00:00",
    "last_seen": "2026-12-13",
    "price": 51547.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9846831448323": {
    "category": "Other",
@@ -173892,7 +173963,7 @@
    "first_seen": "2026-12-02T09:09:32+00:00",
    "last_seen": "2026-12-13",
    "price": 40588.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9850341425411": {
    "category": "Dresses",
@@ -174650,7 +174721,7 @@
    "first_seen": "2026-12-03T11:46:12+00:00",
    "last_seen": "2026-12-13",
    "price": 44169.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9854788763907": {
    "category": "Other",
@@ -174677,7 +174748,7 @@
    "first_seen": "2026-12-03T11:46:12+00:00",
    "last_seen": "2026-12-13",
    "price": 26049.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9854789124355": {
    "category": "Tops",
@@ -174836,7 +174907,7 @@
    "first_seen": "2026-12-03T11:46:12+00:00",
    "last_seen": "2026-12-13",
    "price": 21709.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9854800101635": {
    "category": "Bottoms",
@@ -175056,7 +175127,7 @@
    "first_seen": "2026-12-03T11:46:12+00:00",
    "last_seen": "2026-12-13",
    "price": 30389.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9854832509187": {
    "category": "Tops",
@@ -175334,7 +175405,7 @@
    "first_seen": "2026-12-04T07:26:03+00:00",
    "last_seen": "2026-12-13",
    "price": 17369.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9858130346243": {
    "category": "Other",
@@ -176180,7 +176251,7 @@
    "first_seen": "2026-12-06T02:52:33+00:00",
    "last_seen": "2026-12-13",
    "price": 23445.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9866087268611": {
    "category": "Outerwear",
@@ -176573,7 +176644,7 @@
    "first_seen": "2026-12-06T02:52:33+00:00",
    "last_seen": "2026-12-13",
    "price": 62614.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9866263101699": {
    "category": "Bottoms",
@@ -176912,7 +176983,7 @@
    "first_seen": "2026-12-07T01:28:15+00:00",
    "last_seen": "2026-12-13",
    "price": 15742.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9868514590979": {
    "category": "Tops",
@@ -177503,7 +177574,7 @@
    "first_seen": "2026-12-08T22:07:22+00:00",
    "last_seen": "2026-12-13",
    "price": 21709.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9874630213891": {
    "category": "Tops",
@@ -177568,7 +177639,7 @@
    "first_seen": "2026-12-09T06:50:37+00:00",
    "last_seen": "2026-12-13",
    "price": 23445.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9874741592323": {
    "category": "Other",
@@ -177786,7 +177857,7 @@
    "first_seen": "2026-12-09T06:50:37+00:00",
    "last_seen": "2026-12-13",
    "price": 22903.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9874838487299": {
    "category": "Tops",
@@ -177842,7 +177913,7 @@
    "first_seen": "2026-12-09T06:50:37+00:00",
    "last_seen": "2026-12-13",
    "price": 16935.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9874873123075": {
    "category": "Other",
@@ -178016,7 +178087,7 @@
    "first_seen": "2026-12-10T10:20:16+00:00",
    "last_seen": "2026-12-13",
    "price": 9340.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9880225087747": {
    "category": "Tops",
@@ -178318,7 +178389,7 @@
    "first_seen": "2026-12-11T03:40:11+00:00",
    "last_seen": "2026-12-13",
    "price": 77369.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9883377664259": {
    "category": "Other",
@@ -178383,7 +178454,7 @@
    "first_seen": "2026-12-11T03:40:11+00:00",
    "last_seen": "2026-12-13",
    "price": 65109.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9883519811843": {
    "category": "Other",
@@ -178637,7 +178708,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 17803.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9888657801475": {
    "category": "Tops",
@@ -178774,7 +178845,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 17586.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9888755613955": {
    "category": "Outerwear",
@@ -178902,7 +178973,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 105688.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9892162502915": {
    "category": "Tops",
@@ -178956,7 +179027,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 9123.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9892227776771": {
    "category": "Tops",
@@ -178992,7 +179063,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 9340.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9892281811203": {
    "category": "Other",
@@ -179129,7 +179200,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 15416.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9892526883075": {
    "category": "Tops",
@@ -179169,7 +179240,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 30606.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9892586258691": {
    "category": "Tops",
@@ -179214,6 +179285,15 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 11944.0,
+   "sold": false
+  },
+  "cdg|Ragtag|https://ragtag-global.com/products/9893635260675": {
+   "category": "Outerwear",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 35814.0,
    "sold": false
   },
   "cdg|Raleigh Vintage|https://raleighvintage.com/products/15640862359788": {
@@ -185858,10 +185938,12 @@
    "colours": [
     "Red"
    ],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 130.0,
    "first_run": 1,
    "first_seen": "2026-12-03T11:46:12+00:00",
    "last_seen": "2026-12-13",
-   "price": 130.0,
+   "price": 104.0,
    "sold": false
   },
   "cdg|Tokio 7|https://tokio7ny.com/products/15554155118819": {
@@ -200665,6 +200747,28 @@
    "price": 210.0,
    "sold": false
   },
+  "gaultier|DolceVitaHub|https://dolcevitahub.com/products/11569225204054": {
+   "category": "Bags & accessories",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 817.0,
+   "sold": false
+  },
+  "gaultier|DolceVitaHub|https://dolcevitahub.com/products/11569231692118": {
+   "category": "Bottoms",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 241.0,
+   "sold": false
+  },
   "gaultier|DolceVitaHub|https://dolcevitahub.com/products/9737458188630": {
    "category": "Dresses",
    "colours": [
@@ -203232,6 +203336,17 @@
    "first_seen": "2026-10-05T08:24:20+00:00",
    "last_seen": "2026-12-13",
    "price": 650.0,
+   "sold": false
+  },
+  "gaultier|Her-Age|https://her-age.com/products/11473833328967": {
+   "category": "Bottoms",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 450.0,
    "sold": false
   },
   "gaultier|Her-Age|https://her-age.com/products/11475654443335": {
@@ -211381,7 +211496,7 @@
    "first_seen": "2026-10-22T23:45:41+00:00",
    "last_seen": "2026-12-13",
    "price": 99.9,
-   "sold": false
+   "sold": true
   },
   "issey|2nd Street|https://ec.2ndstreetusa.com/products/15403777392749": {
    "category": "Bottoms",
@@ -248584,12 +248699,12 @@
     "Green",
     "Red"
    ],
-   "drop_at": "2026-11-18T11:29:54+00:00",
+   "drop_at": "2026-12-13T16:15:39+00:00",
    "drop_from": 129.9,
    "first_run": 0,
    "first_seen": "2024-07-13T19:27:34+00:00",
    "last_seen": "2026-12-13",
-   "price": 129.9,
+   "price": 89.9,
    "sold": false
   },
   "lang|2nd Street|https://ec.2ndstreetusa.com/products/7450840924269": {
@@ -265818,7 +265933,7 @@
    "first_seen": "2025-10-15T23:57:18+00:00",
    "last_seen": "2026-12-13",
    "price": 35.9,
-   "sold": false
+   "sold": true
   },
   "margiela|2nd Street|https://ec.2ndstreetusa.com/products/7771187871853": {
    "category": "Footwear",
@@ -276843,6 +276958,17 @@
    "price": 275.0,
    "sold": false
   },
+  "margiela|Her-Age|https://her-age.com/products/11494856360263": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 280.0,
+   "sold": false
+  },
   "margiela|Her-Age|https://her-age.com/products/11572157251911": {
    "category": "Bags & accessories",
    "colours": [],
@@ -281611,7 +281737,7 @@
    "first_seen": "2026-12-11T03:40:11+00:00",
    "last_seen": "2026-12-13",
    "price": 150.0,
-   "sold": false
+   "sold": true
   },
   "margiela|Luke's|https://lukes.store/products/15498331128112": {
    "category": "Tops",
@@ -301046,7 +301172,7 @@
    "first_seen": "2026-10-22T17:57:46+00:00",
    "last_seen": "2026-12-13",
    "price": 400.0,
-   "sold": false
+   "sold": true
   },
   "numbernine|Odyssey Rebuild|https://odysseyrebuild.com/products/15451634499890": {
    "category": "Tops",
@@ -303836,10 +303962,12 @@
    "colours": [
     "White"
    ],
+   "drop_at": "2026-12-13T16:15:39+00:00",
+   "drop_from": 109.9,
    "first_run": 0,
    "first_seen": "2026-07-15T20:29:35+00:00",
    "last_seen": "2026-12-13",
-   "price": 109.9,
+   "price": 99.9,
    "sold": false
   },
   "raf|2nd Street|https://ec.2ndstreetusa.com/products/8153771049069": {
@@ -320289,6 +320417,18 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 163.0,
+   "sold": false
+  },
+  "ralph|DolceVitaHub|https://dolcevitahub.com/products/11569222058326": {
+   "category": "Outerwear",
+   "colours": [
+    "Green",
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 157.0,
    "sold": false
   },
   "ralph|DolceVitaHub|https://dolcevitahub.com/products/9751012737366": {
@@ -344018,6 +344158,37 @@
    "price": 119.99,
    "sold": false
   },
+  "ralph|Lord Ralph London|https://lordralphlondon.com/products/16351488868730": {
+   "category": "Bags & accessories",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 239.99,
+   "sold": false
+  },
+  "ralph|Lord Ralph London|https://lordralphlondon.com/products/16351779127674": {
+   "category": "Outerwear",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 109.99,
+   "sold": false
+  },
+  "ralph|Lord Ralph London|https://lordralphlondon.com/products/16351805538682": {
+   "category": "Outerwear",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 89.99,
+   "sold": false
+  },
   "ralph|Luke's|https://lukes.store/products/10029364478256": {
    "category": "Bottoms",
    "colours": [
@@ -367017,7 +367188,7 @@
    "first_seen": "2026-12-02T09:09:32+00:00",
    "last_seen": "2026-12-13",
    "price": 20.35,
-   "sold": false
+   "sold": true
   },
   "ralph|Messina Hembry|https://messinahembry.com/products/16337108599162": {
    "category": "Tops",
@@ -367761,7 +367932,7 @@
    "first_seen": "2026-12-04T07:26:03+00:00",
    "last_seen": "2026-12-13",
    "price": 15.37,
-   "sold": false
+   "sold": true
   },
   "ralph|Messina Hembry|https://messinahembry.com/products/16342242984314": {
    "category": "Tops",
@@ -368692,7 +368863,7 @@
    "first_seen": "2026-12-07T01:28:15+00:00",
    "last_seen": "2026-12-13",
    "price": 15.13,
-   "sold": false
+   "sold": true
   },
   "ralph|Messina Hembry|https://messinahembry.com/products/16343826989434": {
    "category": "Tops",
@@ -369115,7 +369286,7 @@
    "first_seen": "2026-12-09T06:50:37+00:00",
    "last_seen": "2026-12-13",
    "price": 22.55,
-   "sold": false
+   "sold": true
   },
   "ralph|Messina Hembry|https://messinahembry.com/products/16345666486650": {
    "category": "Bottoms",
@@ -370011,6 +370182,50 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 22.05,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16351600607610": {
+   "category": "Outerwear",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 43.72,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16351680463226": {
+   "category": "Bottoms",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 23.57,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16351692259706": {
+   "category": "Bottoms",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 13.98,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16351793447290": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 12.37,
    "sold": false
   },
   "ralph|Michael's|https://michaelsconsignment.com/products/10326755475631": {
@@ -371357,7 +371572,7 @@
    "first_seen": "2026-11-06T02:42:58+00:00",
    "last_seen": "2026-12-13",
    "price": 126.0,
-   "sold": false
+   "sold": true
   },
   "ralph|Planet Vintage|https://planetvintage.store/products/15479404757145": {
    "category": "Tops",
@@ -371817,7 +372032,7 @@
    "first_seen": "2026-11-19T03:35:34+00:00",
    "last_seen": "2026-12-13",
    "price": 114.0,
-   "sold": false
+   "sold": true
   },
   "ralph|Planet Vintage|https://planetvintage.store/products/15527180599449": {
    "category": "Tops",
@@ -372926,7 +373141,7 @@
    "first_seen": "2026-12-11T20:13:00+00:00",
    "last_seen": "2026-12-13",
    "price": 129.0,
-   "sold": false
+   "sold": true
   },
   "ralph|Planet Vintage|https://planetvintage.store/products/15578701070489": {
    "category": "Tops",
@@ -373003,7 +373218,7 @@
    "first_seen": "2026-12-11T20:13:00+00:00",
    "last_seen": "2026-12-13",
    "price": 149.0,
-   "sold": false
+   "sold": true
   },
   "ralph|Planet Vintage|https://planetvintage.store/products/15580455665817": {
    "category": "Tops",
@@ -384838,7 +385053,7 @@
    "first_seen": "2026-10-30T10:42:31+00:00",
    "last_seen": "2026-12-13",
    "price": 32.39,
-   "sold": false
+   "sold": true
   },
   "ralph|Thrifted|https://www.thrifted.com/products/16416532955523": {
    "category": "Tops",
@@ -396072,7 +396287,7 @@
    "first_seen": "2026-11-19T18:40:27+00:00",
    "last_seen": "2026-12-13",
    "price": 32.39,
-   "sold": false
+   "sold": true
   },
   "ralph|Thrifted|https://www.thrifted.com/products/16445801988483": {
    "category": "Tops",
@@ -396187,7 +396402,7 @@
    "first_seen": "2026-11-19T18:40:27+00:00",
    "last_seen": "2026-12-13",
    "price": 32.39,
-   "sold": false
+   "sold": true
   },
   "ralph|Thrifted|https://www.thrifted.com/products/16445804282243": {
    "category": "Tops",
@@ -407361,7 +407576,7 @@
    "first_seen": "2026-09-30T18:56:10+00:00",
    "last_seen": "2026-12-13",
    "price": 157.6,
-   "sold": false
+   "sold": true
   },
   "ralph|VSP Consignment|https://vspconsignment.com/products/15376221012159": {
    "category": "Bottoms",
@@ -410820,7 +411035,6 @@
   "ralph|Vintage Rare USA|https://www.vintagerareusa.com/products/15559957348567": {
    "category": "Outerwear",
    "colours": [
-    "Blue",
     "Red"
    ],
    "first_run": 1,
@@ -457606,6 +457820,15 @@
    "price": 215.0,
    "sold": false
   },
+  "rick|Midtown Archive|https://midtownarchive.com/products/16047115632800": {
+   "category": "Tops",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-13T16:15:39+00:00",
+   "last_seen": "2026-12-13",
+   "price": 160.0,
+   "sold": false
+  },
   "rick|Nationalbunker|https://nationalbunker.store/products/15196730032451": {
    "category": "Tops",
    "colours": [],
@@ -468849,7 +469072,7 @@
    "first_seen": "2025-12-16T14:56:35+00:00",
    "last_seen": "2026-12-13",
    "price": 395.0,
-   "sold": false
+   "sold": true
   },
   "rick|Twins Selling Things|https://twinssellingthings.de/products/9915864744264": {
    "category": "Tops",
@@ -505976,7 +506199,7 @@
    "first_seen": "2025-09-13T22:36:37+00:00",
    "last_seen": "2026-12-13",
    "price": 36767.0,
-   "sold": true
+   "sold": false
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9096524300547": {
    "category": "Other",
@@ -506003,7 +506226,7 @@
    "first_seen": "2025-10-09T23:53:59+00:00",
    "last_seen": "2026-12-13",
    "price": 44363.0,
-   "sold": false
+   "sold": true
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9131772969219": {
    "category": "Footwear",
@@ -506075,7 +506298,7 @@
    "first_seen": "2025-11-22T11:42:44+00:00",
    "last_seen": "2026-12-13",
    "price": 34163.0,
-   "sold": false
+   "sold": true
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9215822725379": {
    "category": "Bottoms",
@@ -507047,7 +507270,7 @@
    "first_seen": "2026-09-22T23:13:39+00:00",
    "last_seen": "2026-12-13",
    "price": 62614.0,
-   "sold": false
+   "sold": true
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9684771504387": {
    "category": "Tops",
@@ -507092,7 +507315,7 @@
    "first_seen": "2026-09-28T22:09:15+00:00",
    "last_seen": "2026-12-13",
    "price": 45362.0,
-   "sold": true
+   "sold": false
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9700732141827": {
    "category": "Dresses",
@@ -508244,7 +508467,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-13",
    "price": 18888.0,
-   "sold": false
+   "sold": true
   },
   "yohji|Recente Studio|https://recentestudio.com/products/11957248819540": {
    "category": "Outerwear",
