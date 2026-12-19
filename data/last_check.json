@@ -1,11 +1,15 @@
 {
- "checked": "2026-12-18T23:14:12+00:00",
- "seconds": 229,
- "requests": 894,
+ "checked": "2026-12-19T02:21:20+00:00",
+ "seconds": 230,
+ "requests": 1023,
  "refused": 0,
  "not_asked": 0,
  "stopped_early": false,
- "busy_shops": [],
- "unreachable_shops": [],
- "collections": 708
+ "busy_shops": [
+  "Shop Status"
+ ],
+ "unreachable_shops": [
+  "Shop Status"
+ ],
+ "collections": 711
 }
