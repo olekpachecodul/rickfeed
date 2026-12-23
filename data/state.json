@@ -10131,7 +10131,7 @@
    "first_seen": "2026-12-22T15:50:17+00:00",
    "last_seen": "2026-12-23",
    "price": 24747.0,
-   "sold": true
+   "sold": false
   },
   "ann|Raleigh Vintage|https://raleighvintage.com/products/9019741667564": {
    "category": "Outerwear",
@@ -11538,10 +11538,12 @@
    "colours": [
     "Black"
    ],
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 720.0,
    "first_run": 1,
    "first_seen": "2026-12-16T09:53:43+00:00",
    "last_seen": "2026-12-23",
-   "price": 720.0,
+   "price": 576.0,
    "sold": false
   },
   "ann|Tokio 7|https://tokio7ny.com/products/15593895559395": {
@@ -13751,6 +13753,15 @@
    "last_seen": "2026-12-23",
    "price": 630.0,
    "sold": true
+  },
+  "ann|Vertical Rags|https://verticalrags.eu/products/11115270439179": {
+   "category": "Tops",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 375.0,
+   "sold": false
   },
   "ann|Vertical Rags|https://verticalrags.eu/products/8012743868683": {
    "category": "Tops",
@@ -39160,12 +39171,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 1305.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 1302.0,
    "first_run": 0,
    "first_seen": "2019-11-21T13:44:08+00:00",
    "last_seen": "2026-12-23",
-   "price": 1302.0,
+   "price": 1301.0,
    "sold": true
   },
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/4377195905126": {
@@ -39221,12 +39232,12 @@
    "colours": [
     "White"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 432.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 431.0,
    "first_run": 0,
    "first_seen": "2019-11-21T13:58:02+00:00",
    "last_seen": "2026-12-23",
-   "price": 431.0,
+   "price": 430.0,
    "sold": true
   },
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/4377228968038": {
@@ -39234,12 +39245,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 650.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 649.0,
    "first_run": 0,
    "first_seen": "2019-11-21T13:58:14+00:00",
    "last_seen": "2026-12-23",
-   "price": 649.0,
+   "price": 648.0,
    "sold": true
   },
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/4377252397158": {
@@ -39291,12 +39302,12 @@
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/4377273270374": {
    "category": "Tops",
    "colours": [],
-   "drop_at": "2026-12-18T23:14:12+00:00",
+   "drop_at": "2026-12-23T15:15:24+00:00",
    "drop_from": 99.0,
    "first_run": 0,
    "first_seen": "2019-11-21T14:14:54+00:00",
    "last_seen": "2026-12-23",
-   "price": 99.0,
+   "price": 98.0,
    "sold": true
   },
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/4585204482150": {
@@ -39341,12 +39352,12 @@
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/6118652149955": {
    "category": "Bottoms",
    "colours": [],
-   "drop_at": "2026-12-22T21:08:09+00:00",
-   "drop_from": 274.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 273.0,
    "first_run": 0,
    "first_seen": "2020-12-04T18:05:43+00:00",
    "last_seen": "2026-12-23",
-   "price": 273.0,
+   "price": 272.0,
    "sold": true
   },
   "balenciaga|Backyard Archive|https://backyardarchive.us/products/9962094788951": {
@@ -42751,6 +42762,40 @@
    "first_seen": "2026-12-23T07:47:28+00:00",
    "last_seen": "2026-12-23",
    "price": 436.0,
+   "sold": false
+  },
+  "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/11628788711766": {
+   "category": "Footwear",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 374.0,
+   "sold": false
+  },
+  "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/11628826984790": {
+   "category": "Tops",
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 125.0,
+   "sold": false
+  },
+  "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/11628839797078": {
+   "category": "Bags & accessories",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 809.0,
    "sold": false
   },
   "balenciaga|DolceVitaHub|https://dolcevitahub.com/products/9171695829334": {
@@ -79817,7 +79862,7 @@
    "first_seen": "2026-03-10T23:01:44+00:00",
    "last_seen": "2026-12-23",
    "price": 143446.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9331590496515": {
    "category": "Footwear",
@@ -83148,7 +83193,7 @@
    "first_seen": "2026-08-02T22:50:52+00:00",
    "last_seen": "2026-12-23",
    "price": 109486.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9574689833219": {
    "category": "Tops",
@@ -83607,7 +83652,7 @@
    "first_seen": "2026-08-19T22:53:28+00:00",
    "last_seen": "2026-12-23",
    "price": 166774.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9602165506307": {
    "category": "Other",
@@ -85659,7 +85704,7 @@
    "first_seen": "2026-10-09T23:56:02+00:00",
    "last_seen": "2026-12-23",
    "price": 14982.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9722004766979": {
    "category": "Footwear",
@@ -86120,7 +86165,7 @@
    "first_seen": "2026-10-21T23:42:19+00:00",
    "last_seen": "2026-12-23",
    "price": 83771.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9744248799491": {
    "category": "Dresses",
@@ -86547,7 +86592,7 @@
    "first_seen": "2026-10-31T11:18:14+00:00",
    "last_seen": "2026-12-23",
    "price": 248800.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9770268950787": {
    "category": "Tops",
@@ -87596,7 +87641,7 @@
    "first_seen": "2026-11-20T23:11:36+00:00",
    "last_seen": "2026-12-23",
    "price": 30606.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9822478631171": {
    "category": "Footwear",
@@ -87917,7 +87962,7 @@
    "first_seen": "2026-11-28T03:35:39+00:00",
    "last_seen": "2026-12-23",
    "price": 65109.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9839229042947": {
    "category": "Dresses",
@@ -88384,7 +88429,7 @@
    "first_seen": "2026-12-04T07:26:03+00:00",
    "last_seen": "2026-12-23",
    "price": 41999.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9858228781315": {
    "category": "Tops",
@@ -89446,7 +89491,7 @@
    "first_seen": "2026-12-18T08:29:43+00:00",
    "last_seen": "2026-12-23",
    "price": 28870.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9915032109315": {
    "category": "Tops",
@@ -89464,7 +89509,7 @@
    "first_seen": "2026-12-18T15:16:54+00:00",
    "last_seen": "2026-12-23",
    "price": 15742.0,
-   "sold": false
+   "sold": true
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9915434893571": {
    "category": "Bottoms",
@@ -89482,7 +89527,7 @@
    "first_seen": "2026-12-18T15:16:54+00:00",
    "last_seen": "2026-12-23",
    "price": 27677.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9915659649283": {
    "category": "Footwear",
@@ -89572,7 +89617,7 @@
    "first_seen": "2026-12-18T23:14:12+00:00",
    "last_seen": "2026-12-23",
    "price": 105688.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9918296097027": {
    "category": "Other",
@@ -89707,7 +89752,7 @@
    "first_seen": "2026-12-19T21:45:23+00:00",
    "last_seen": "2026-12-23",
    "price": 27677.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9919920865539": {
    "category": "Footwear",
@@ -89716,7 +89761,7 @@
    "first_seen": "2026-12-20T00:10:57+00:00",
    "last_seen": "2026-12-23",
    "price": 57731.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9922110652675": {
    "category": "Tops",
@@ -89860,7 +89905,7 @@
    "first_seen": "2026-12-22T15:50:17+00:00",
    "last_seen": "2026-12-23",
    "price": 90932.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9928791064835": {
    "category": "Tops",
@@ -89869,7 +89914,7 @@
    "first_seen": "2026-12-22T15:50:17+00:00",
    "last_seen": "2026-12-23",
    "price": 83771.0,
-   "sold": true
+   "sold": false
   },
   "balenciaga|Ragtag|https://ragtag-global.com/products/9929792979203": {
    "category": "Tops",
@@ -97608,10 +97653,12 @@
    "colours": [
     "Black"
    ],
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 1800.0,
    "first_run": 1,
    "first_seen": "2026-12-04T07:26:03+00:00",
    "last_seen": "2026-12-23",
-   "price": 1800.0,
+   "price": 1440.0,
    "sold": false
   },
   "balenciaga|Tokio 7|https://tokio7ny.com/products/15554102952163": {
@@ -115304,7 +115351,7 @@
    "first_seen": "2026-12-23T01:28:59+00:00",
    "last_seen": "2026-12-23",
    "price": 1000.0,
-   "sold": false
+   "sold": true
   },
   "bbs|Elevated Archives|https://elevated-archives.com/products/15078626754895": {
    "category": "Bottoms",
@@ -160551,7 +160598,7 @@
    "first_seen": "2026-12-18T02:09:20+00:00",
    "last_seen": "2026-12-23",
    "price": 100.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Luke's|https://lukes.store/products/15526235668784": {
    "category": "Outerwear",
@@ -181384,7 +181431,7 @@
    "first_seen": "2026-12-04T07:26:03+00:00",
    "last_seen": "2026-12-23",
    "price": 56537.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9858001142019": {
    "category": "Other",
@@ -181623,7 +181670,7 @@
    "first_seen": "2026-12-04T07:26:03+00:00",
    "last_seen": "2026-12-23",
    "price": 18129.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9858147090691": {
    "category": "Outerwear",
@@ -182133,7 +182180,7 @@
    "first_seen": "2026-12-04T23:29:40+00:00",
    "last_seen": "2026-12-23",
    "price": 33210.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9862695518467": {
    "category": "Other",
@@ -182477,7 +182524,7 @@
    "first_seen": "2026-12-06T02:52:33+00:00",
    "last_seen": "2026-12-23",
    "price": 19105.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9866197958915": {
    "category": "Outerwear",
@@ -182645,7 +182692,7 @@
    "first_seen": "2026-12-06T02:52:33+00:00",
    "last_seen": "2026-12-23",
    "price": 49160.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9866217292035": {
    "category": "Outerwear",
@@ -183683,7 +183730,7 @@
    "first_seen": "2026-12-08T22:07:22+00:00",
    "last_seen": "2026-12-23",
    "price": 21709.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9874630213891": {
    "category": "Tops",
@@ -183986,7 +184033,7 @@
    "first_seen": "2026-12-09T06:50:37+00:00",
    "last_seen": "2026-12-23",
    "price": 20190.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9874862768387": {
    "category": "Tops",
@@ -184516,7 +184563,7 @@
    "first_seen": "2026-12-11T03:40:11+00:00",
    "last_seen": "2026-12-23",
    "price": 23445.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9883425440003": {
    "category": "Tops",
@@ -184691,7 +184738,7 @@
    "first_seen": "2026-12-11T03:40:11+00:00",
    "last_seen": "2026-12-23",
    "price": 21709.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9883567784195": {
    "category": "Other",
@@ -184817,7 +184864,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-23",
    "price": 17803.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9888657801475": {
    "category": "Tops",
@@ -184972,7 +185019,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-23",
    "price": 31040.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9888756269315": {
    "category": "Bottoms",
@@ -184999,7 +185046,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-23",
    "price": 24747.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9888763314435": {
    "category": "Tops",
@@ -185309,7 +185356,7 @@
    "first_seen": "2026-12-13T02:19:26+00:00",
    "last_seen": "2026-12-23",
    "price": 15416.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9892526883075": {
    "category": "Tops",
@@ -185583,7 +185630,7 @@
    "first_seen": "2026-12-14T06:33:32+00:00",
    "last_seen": "2026-12-23",
    "price": 9991.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9896161870083": {
    "category": "Tops",
@@ -186378,7 +186425,7 @@
    "first_seen": "2026-12-15T02:37:17+00:00",
    "last_seen": "2026-12-23",
    "price": 44169.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9902816592131": {
    "category": "Tops",
@@ -186819,7 +186866,7 @@
    "first_seen": "2026-12-17T01:23:35+00:00",
    "last_seen": "2026-12-23",
    "price": 24747.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9909014331651": {
    "category": "Other",
@@ -187484,7 +187531,7 @@
    "first_seen": "2026-12-18T15:16:54+00:00",
    "last_seen": "2026-12-23",
    "price": 22143.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9915449147651": {
    "category": "Tops",
@@ -187502,7 +187549,7 @@
    "first_seen": "2026-12-18T15:16:54+00:00",
    "last_seen": "2026-12-23",
    "price": 26049.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9915459862787": {
    "category": "Tops",
@@ -187605,7 +187652,7 @@
    "first_seen": "2026-12-18T15:16:54+00:00",
    "last_seen": "2026-12-23",
    "price": 15416.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9915639103747": {
    "category": "Tops",
@@ -187782,7 +187829,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 39612.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9918262149379": {
    "category": "Other",
@@ -187800,7 +187847,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 24964.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9918262771971": {
    "category": "Tops",
@@ -187809,7 +187856,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 27677.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9918262870275": {
    "category": "Other",
@@ -187836,7 +187883,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 56537.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9918294622467": {
    "category": "Tops",
@@ -187863,7 +187910,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 38852.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9918458462467": {
    "category": "Other",
@@ -187899,7 +187946,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 20516.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9918463639811": {
    "category": "Outerwear",
@@ -187910,7 +187957,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 41022.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919031771395": {
    "category": "Outerwear",
@@ -187928,7 +187975,7 @@
    "first_seen": "2026-12-19T18:45:50+00:00",
    "last_seen": "2026-12-23",
    "price": 69991.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919032951043": {
    "category": "Other",
@@ -187977,7 +188024,7 @@
    "first_seen": "2026-12-19T18:45:50+00:00",
    "last_seen": "2026-12-23",
    "price": 20516.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919059034371": {
    "category": "Other",
@@ -187995,7 +188042,7 @@
    "first_seen": "2026-12-19T18:45:50+00:00",
    "last_seen": "2026-12-23",
    "price": 38418.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919067685123": {
    "category": "Tops",
@@ -188193,7 +188240,7 @@
    "first_seen": "2026-12-19T18:45:50+00:00",
    "last_seen": "2026-12-23",
    "price": 49160.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919201968387": {
    "category": "Other",
@@ -188292,7 +188339,7 @@
    "first_seen": "2026-12-19T18:45:50+00:00",
    "last_seen": "2026-12-23",
    "price": 44169.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919243321603": {
    "category": "Outerwear",
@@ -188393,7 +188440,7 @@
    "first_seen": "2026-12-19T21:45:23+00:00",
    "last_seen": "2026-12-23",
    "price": 34947.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919902384387": {
    "category": "Bottoms",
@@ -188460,7 +188507,7 @@
    "first_seen": "2026-12-20T00:10:57+00:00",
    "last_seen": "2026-12-23",
    "price": 83771.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9919970509059": {
    "category": "Bottoms",
@@ -189553,7 +189600,7 @@
    "first_seen": "2026-12-22T01:50:27+00:00",
    "last_seen": "2026-12-23",
    "price": 13680.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9927746945283": {
    "category": "Other",
@@ -189679,7 +189726,7 @@
    "first_seen": "2026-12-22T01:50:27+00:00",
    "last_seen": "2026-12-23",
    "price": 15416.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9927925825795": {
    "category": "Outerwear",
@@ -189841,7 +189888,7 @@
    "first_seen": "2026-12-22T15:50:17+00:00",
    "last_seen": "2026-12-23",
    "price": 69991.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9928790900995": {
    "category": "Bottoms",
@@ -189861,7 +189908,7 @@
    "first_seen": "2026-12-22T15:50:17+00:00",
    "last_seen": "2026-12-23",
    "price": 31908.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9928791490819": {
    "category": "Outerwear",
@@ -189870,7 +189917,7 @@
    "first_seen": "2026-12-22T15:50:17+00:00",
    "last_seen": "2026-12-23",
    "price": 28002.0,
-   "sold": true
+   "sold": false
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9928792408323": {
    "category": "Dresses",
@@ -190384,7 +190431,7 @@
    "first_seen": "2026-12-23T01:28:59+00:00",
    "last_seen": "2026-12-23",
    "price": 58924.0,
-   "sold": false
+   "sold": true
   },
   "cdg|Ragtag|https://ragtag-global.com/products/9930239344899": {
    "category": "Other",
@@ -190412,6 +190459,24 @@
    "last_seen": "2026-12-23",
    "price": 17369.0,
    "sold": true
+  },
+  "cdg|Ragtag|https://ragtag-global.com/products/9932768018691": {
+   "category": "Other",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19105.0,
+   "sold": false
+  },
+  "cdg|Ragtag|https://ragtag-global.com/products/9932768608515": {
+   "category": "Dresses",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 58924.0,
+   "sold": false
   },
   "cdg|Raleigh Vintage|https://raleighvintage.com/products/15640862359788": {
    "category": "Outerwear",
@@ -193296,7 +193361,7 @@
    "colours": [],
    "first_run": 0,
    "first_seen": "2026-10-30T16:40:05+00:00",
-   "last_seen": "2026-11-18",
+   "last_seen": "2026-12-23",
    "price": 89.95,
    "sold": false
   },
@@ -197110,10 +197175,12 @@
    "colours": [
     "Blue"
    ],
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 650.0,
    "first_run": 1,
    "first_seen": "2026-11-26T02:29:41+00:00",
    "last_seen": "2026-12-23",
-   "price": 650.0,
+   "price": 520.0,
    "sold": false
   },
   "cdg|Tokio 7|https://tokio7ny.com/products/15531687837923": {
@@ -210090,7 +210157,7 @@
    "colours": [],
    "first_run": 1,
    "first_seen": "2026-12-03T11:46:12+00:00",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "price": 1150.0,
    "sold": false
   },
@@ -212608,6 +212675,41 @@
    "first_seen": "2026-12-22T21:08:09+00:00",
    "last_seen": "2026-12-23",
    "price": 498.0,
+   "sold": false
+  },
+  "gaultier|DolceVitaHub|https://dolcevitahub.com/products/11628635193686": {
+   "category": "Outerwear",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 571.0,
+   "sold": false
+  },
+  "gaultier|DolceVitaHub|https://dolcevitahub.com/products/11628693586262": {
+   "category": "Outerwear",
+   "colours": [
+    "Black",
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 394.0,
+   "sold": false
+  },
+  "gaultier|DolceVitaHub|https://dolcevitahub.com/products/11628795724118": {
+   "category": "Tops",
+   "colours": [
+    "Blue",
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 332.0,
    "sold": false
   },
   "gaultier|DolceVitaHub|https://dolcevitahub.com/products/9737458188630": {
@@ -223250,10 +223352,12 @@
    "colours": [
     "Brown"
    ],
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 740.0,
    "first_run": 0,
    "first_seen": "2026-12-09T20:13:19+00:00",
    "last_seen": "2026-12-23",
-   "price": 740.0,
+   "price": 592.0,
    "sold": false
   },
   "guidi|Tokio 7|https://tokio7ny.com/products/15572435730659": {
@@ -237642,12 +237746,12 @@
    "colours": [
     "Grey"
    ],
-   "drop_at": "2026-12-23T01:28:59+00:00",
-   "drop_from": 323.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 322.0,
    "first_run": 0,
    "first_seen": "2020-01-21T15:40:09+00:00",
    "last_seen": "2026-12-23",
-   "price": 322.0,
+   "price": 321.0,
    "sold": true
   },
   "issey|Backyard Archive|https://backyardarchive.us/products/4530252284006": {
@@ -237655,12 +237759,12 @@
    "colours": [
     "Blue"
    ],
-   "drop_at": "2026-12-23T01:28:59+00:00",
-   "drop_from": 323.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 322.0,
    "first_run": 0,
    "first_seen": "2020-01-21T16:07:18+00:00",
    "last_seen": "2026-12-23",
-   "price": 322.0,
+   "price": 321.0,
    "sold": true
   },
   "issey|Bohème Vintage|https://bohemevintage.com/products/4454907052135": {
@@ -245465,7 +245569,7 @@
    "first_seen": "2026-12-11T03:40:11+00:00",
    "last_seen": "2026-12-23",
    "price": 9340.0,
-   "sold": false
+   "sold": true
   },
   "issey|Ragtag|https://ragtag-global.com/products/9896143225091": {
    "category": "Tops",
@@ -264976,12 +265080,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 492.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 491.0,
    "first_run": 0,
    "first_seen": "2023-03-05T18:43:55+00:00",
    "last_seen": "2026-12-23",
-   "price": 491.0,
+   "price": 490.0,
    "sold": true
   },
   "lang|Backyard Archive|https://backyardarchive.us/products/8483152167255": {
@@ -265002,12 +265106,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-12-22T21:08:09+00:00",
-   "drop_from": 274.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 273.0,
    "first_run": 0,
    "first_seen": "2025-10-02T15:31:43+00:00",
    "last_seen": "2026-12-23",
-   "price": 273.0,
+   "price": 272.0,
    "sold": true
   },
   "lang|Caramia Vintage|https://caramiavintage.com/products/9118694801596": {
@@ -277191,6 +277295,15 @@
    "price": 250.0,
    "sold": true
   },
+  "lang|Vertical Rags|https://verticalrags.eu/products/11115270144267": {
+   "category": "Tops",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 240.0,
+   "sold": false
+  },
   "lang|Vertical Rags|https://verticalrags.eu/products/8394957259019": {
    "category": "Tops",
    "colours": [],
@@ -279041,7 +279154,7 @@
    "first_seen": "2026-12-15T22:14:58+00:00",
    "last_seen": "2026-12-23",
    "price": 349.9,
-   "sold": false
+   "sold": true
   },
   "margiela|2nd Street|https://ec.2ndstreetusa.com/products/15589424136301": {
    "category": "Footwear",
@@ -284613,12 +284726,12 @@
    "colours": [
     "Brown"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 361.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 360.0,
    "first_run": 0,
    "first_seen": "2025-08-08T16:55:49+00:00",
    "last_seen": "2026-12-23",
-   "price": 360.0,
+   "price": 359.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/10285836599639": {
@@ -284637,23 +284750,23 @@
    "colours": [
     "Grey"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 863.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 861.0,
    "first_run": 0,
    "first_seen": "2025-10-12T15:50:16+00:00",
    "last_seen": "2026-12-23",
-   "price": 861.0,
+   "price": 860.0,
    "sold": false
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/10316052300119": {
    "category": "Bottoms",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 492.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 491.0,
    "first_run": 0,
    "first_seen": "2025-10-12T16:08:32+00:00",
    "last_seen": "2026-12-23",
-   "price": 491.0,
+   "price": 490.0,
    "sold": false
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/10358322168151": {
@@ -284700,12 +284813,12 @@
    "colours": [
     "Brown"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 601.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 600.0,
    "first_run": 0,
    "first_seen": "2025-11-29T07:53:39+00:00",
    "last_seen": "2026-12-23",
-   "price": 600.0,
+   "price": 599.0,
    "sold": false
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/10471100449111": {
@@ -284746,23 +284859,23 @@
    "colours": [
     "Purple"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 683.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 681.0,
    "first_run": 0,
    "first_seen": "2021-10-06T13:37:43+00:00",
    "last_seen": "2026-12-23",
-   "price": 681.0,
+   "price": 680.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/6874184843459": {
    "category": "Outerwear",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 1627.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 1623.0,
    "first_run": 0,
    "first_seen": "2022-12-18T19:19:48+00:00",
    "last_seen": "2026-12-23",
-   "price": 1623.0,
+   "price": 1621.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/7956236665056": {
@@ -284770,12 +284883,12 @@
    "colours": [
     "Green"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 1474.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 1471.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:34:20+00:00",
    "last_seen": "2026-12-23",
-   "price": 1471.0,
+   "price": 1469.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/7956236959968": {
@@ -284784,12 +284897,12 @@
     "Grey",
     "Green"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 1474.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 1471.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:34:20+00:00",
    "last_seen": "2026-12-23",
-   "price": 1471.0,
+   "price": 1469.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/7956428488928": {
@@ -284797,12 +284910,12 @@
    "colours": [
     "Brown"
    ],
-   "drop_at": "2026-12-18T23:14:12+00:00",
+   "drop_at": "2026-12-23T15:15:24+00:00",
    "drop_from": 246.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:29:55+00:00",
    "last_seen": "2026-12-23",
-   "price": 246.0,
+   "price": 245.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/7957713191136": {
@@ -284819,12 +284932,12 @@
   "margiela|Backyard Archive|https://backyardarchive.us/products/8006359023840": {
    "category": "Other",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 519.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 518.0,
    "first_run": 0,
    "first_seen": "2023-03-05T18:47:57+00:00",
    "last_seen": "2026-12-23",
-   "price": 518.0,
+   "price": 517.0,
    "sold": true
   },
   "margiela|Backyard Archive|https://backyardarchive.us/products/8006370525408": {
@@ -313608,12 +313721,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 819.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 817.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:29:30+00:00",
    "last_seen": "2026-12-23",
-   "price": 817.0,
+   "price": 816.0,
    "sold": true
   },
   "numbernine|Crybynoon Archive|https://crybynoon.com/products/8412671082631": {
@@ -317068,12 +317181,12 @@
    "colours": [
     "White"
    ],
-   "drop_at": "2026-12-18T23:14:12+00:00",
+   "drop_at": "2026-12-23T15:15:24+00:00",
    "drop_from": 99.0,
    "first_run": 0,
    "first_seen": "2026-07-27T16:43:52+00:00",
    "last_seen": "2026-12-23",
-   "price": 99.0,
+   "price": 98.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10311450493271": {
@@ -317176,12 +317289,12 @@
    "colours": [
     "Grey"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 644.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 643.0,
    "first_run": 0,
    "first_seen": "2026-01-19T11:51:05+00:00",
    "last_seen": "2026-12-23",
-   "price": 643.0,
+   "price": 642.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10573091930455": {
@@ -317223,12 +317336,12 @@
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783575867735": {
    "category": "Bottoms",
    "colours": [],
-   "drop_at": "2026-12-18T23:14:12+00:00",
+   "drop_at": "2026-12-23T15:15:24+00:00",
    "drop_from": 99.0,
    "first_run": 0,
    "first_seen": "2026-04-26T14:14:02+00:00",
    "last_seen": "2026-12-23",
-   "price": 99.0,
+   "price": 98.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783576785239": {
@@ -317304,23 +317417,23 @@
    "colours": [
     "White"
    ],
-   "drop_at": "2026-12-22T21:08:09+00:00",
-   "drop_from": 274.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 273.0,
    "first_run": 0,
    "first_seen": "2026-04-26T14:15:14+00:00",
    "last_seen": "2026-12-23",
-   "price": 273.0,
+   "price": 272.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783579898199": {
    "category": "Bags & accessories",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 601.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 600.0,
    "first_run": 0,
    "first_seen": "2026-04-26T14:15:17+00:00",
    "last_seen": "2026-12-23",
-   "price": 600.0,
+   "price": 599.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783580127575": {
@@ -317335,23 +317448,23 @@
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783580488023": {
    "category": "Bags & accessories",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 644.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 643.0,
    "first_run": 0,
    "first_seen": "2026-04-26T14:15:26+00:00",
    "last_seen": "2026-12-23",
-   "price": 643.0,
+   "price": 642.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783582257495": {
    "category": "Bottoms",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 492.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 491.0,
    "first_run": 0,
    "first_seen": "2026-04-26T14:15:56+00:00",
    "last_seen": "2026-12-23",
-   "price": 491.0,
+   "price": 490.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783582290263": {
@@ -317359,12 +317472,12 @@
    "colours": [
     "Yellow"
    ],
-   "drop_at": "2026-12-23T01:28:59+00:00",
-   "drop_from": 383.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 382.0,
    "first_run": 0,
    "first_seen": "2026-04-26T14:15:58+00:00",
    "last_seen": "2026-12-23",
-   "price": 382.0,
+   "price": 381.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/10783582388567": {
@@ -317443,12 +317556,12 @@
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/5964179079363": {
    "category": "Outerwear",
    "colours": [],
-   "drop_at": "2026-12-23T01:28:59+00:00",
-   "drop_from": 383.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 382.0,
    "first_run": 0,
    "first_seen": "2020-10-20T18:22:29+00:00",
    "last_seen": "2026-12-23",
-   "price": 382.0,
+   "price": 381.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/7936130613472": {
@@ -317469,34 +317582,34 @@
    "colours": [
     "Red"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 753.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 752.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:35:00+00:00",
    "last_seen": "2026-12-23",
-   "price": 752.0,
+   "price": 751.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/7956232175840": {
    "category": "Tops",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 644.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 643.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:29:49+00:00",
    "last_seen": "2026-12-23",
-   "price": 643.0,
+   "price": 642.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/7956232372448": {
    "category": "Tops",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 1583.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 1580.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:34:22+00:00",
    "last_seen": "2026-12-23",
-   "price": 1580.0,
+   "price": 1578.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/7956237943008": {
@@ -317505,12 +317618,12 @@
     "Grey",
     "Red"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 3820.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 3812.0,
    "first_run": 0,
    "first_seen": "2025-10-02T20:13:17+00:00",
    "last_seen": "2026-12-23",
-   "price": 3812.0,
+   "price": 3808.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/7987186925792": {
@@ -317543,12 +317656,12 @@
     "Grey",
     "Green"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 737.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 736.0,
    "first_run": 0,
    "first_seen": "2023-03-05T18:56:41+00:00",
    "last_seen": "2026-12-23",
-   "price": 736.0,
+   "price": 735.0,
    "sold": false
   },
   "rafcalvin|Backyard Archive|https://backyardarchive.us/products/8476784099671": {
@@ -317556,12 +317669,12 @@
    "colours": [
     "Yellow"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 410.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 409.0,
    "first_run": 0,
    "first_seen": "2023-07-09T17:47:27+00:00",
    "last_seen": "2026-12-23",
-   "price": 409.0,
+   "price": 408.0,
    "sold": false
   },
   "rafcalvin|Final Blow|https://www.finalblowchicago.com/products/7444658946182": {
@@ -322948,12 +323061,12 @@
    "colours": [
     "Red"
    ],
-   "drop_at": "2026-12-22T21:08:09+00:00",
-   "drop_from": 274.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 273.0,
    "first_run": 0,
    "first_seen": "2025-11-29T16:11:31+00:00",
    "last_seen": "2026-12-23",
-   "price": 273.0,
+   "price": 272.0,
    "sold": true
   },
   "raf|Backyard Archive|https://backyardarchive.us/products/10399388172631": {
@@ -323055,23 +323168,23 @@
   "raf|Backyard Archive|https://backyardarchive.us/products/4377217007718": {
    "category": "Tops",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 410.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 409.0,
    "first_run": 0,
    "first_seen": "2019-11-21T13:53:41+00:00",
    "last_seen": "2026-12-23",
-   "price": 409.0,
+   "price": 408.0,
    "sold": true
   },
   "raf|Backyard Archive|https://backyardarchive.us/products/4377236471910": {
    "category": "Tops",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 704.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 703.0,
    "first_run": 0,
    "first_seen": "2019-11-21T14:00:11+00:00",
    "last_seen": "2026-12-23",
-   "price": 703.0,
+   "price": 702.0,
    "sold": true
   },
   "raf|Backyard Archive|https://backyardarchive.us/products/4942501675110": {
@@ -323101,12 +323214,12 @@
   "raf|Backyard Archive|https://backyardarchive.us/products/6829393576131": {
    "category": "Tops",
    "colours": [],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 481.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 480.0,
    "first_run": 0,
    "first_seen": "2021-10-06T16:56:03+00:00",
    "last_seen": "2026-12-23",
-   "price": 480.0,
+   "price": 479.0,
    "sold": true
   },
   "raf|Backyard Archive|https://backyardarchive.us/products/7955703464160": {
@@ -323114,12 +323227,12 @@
    "colours": [
     "Black"
    ],
-   "drop_at": "2026-12-23T07:47:28+00:00",
-   "drop_from": 2019.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 2015.0,
    "first_run": 0,
    "first_seen": "2022-12-18T18:36:06+00:00",
    "last_seen": "2026-12-23",
-   "price": 2015.0,
+   "price": 2013.0,
    "sold": false
   },
   "raf|Backyard Archive|https://backyardarchive.us/products/7956221559008": {
@@ -336063,6 +336176,29 @@
    "first_seen": "2026-12-23T07:47:28+00:00",
    "last_seen": "2026-12-23",
    "price": 104.0,
+   "sold": false
+  },
+  "ralph|DolceVitaHub|https://dolcevitahub.com/products/11628646629718": {
+   "category": "Outerwear",
+   "colours": [
+    "White",
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 291.0,
+   "sold": false
+  },
+  "ralph|DolceVitaHub|https://dolcevitahub.com/products/11628805685590": {
+   "category": "Outerwear",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 182.0,
    "sold": false
   },
   "ralph|DolceVitaHub|https://dolcevitahub.com/products/9751012737366": {
@@ -358009,10 +358145,12 @@
   "ralph|Lord Ralph London|https://lordralphlondon.com/products/16270946500986": {
    "category": "Tops",
    "colours": [],
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 114.99,
    "first_run": 0,
    "first_seen": "2026-11-04T15:37:57+00:00",
    "last_seen": "2026-12-23",
-   "price": 114.99,
+   "price": 99.99,
    "sold": false
   },
   "ralph|Lord Ralph London|https://lordralphlondon.com/products/16270957969786": {
@@ -386410,7 +386548,7 @@
    "first_seen": "2026-12-15T02:37:17+00:00",
    "last_seen": "2026-12-23",
    "price": 22.88,
-   "sold": false
+   "sold": true
   },
   "ralph|Messina Hembry|https://messinahembry.com/products/16353082147194": {
    "category": "Tops",
@@ -388400,6 +388538,50 @@
    "first_seen": "2026-12-23T07:47:28+00:00",
    "last_seen": "2026-12-23",
    "price": 32.16,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16362277208442": {
+   "category": "Bottoms",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 20.95,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16362379673978": {
+   "category": "Bottoms",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 22.06,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16362413818234": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 18.28,
+   "sold": false
+  },
+  "ralph|Messina Hembry|https://messinahembry.com/products/16362478666106": {
+   "category": "Outerwear",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 44.95,
    "sold": false
   },
   "ralph|Michael's|https://michaelsconsignment.com/products/10326755475631": {
@@ -397389,7 +397571,7 @@
    "first_seen": "2026-09-24T10:25:05+00:00",
    "last_seen": "2026-12-23",
    "price": 35.74,
-   "sold": false
+   "sold": true
   },
   "ralph|Thrifted|https://www.thrifted.com/products/16347776909699": {
    "category": "Tops",
@@ -428545,7 +428727,7 @@
    "first_seen": "2026-12-15T02:37:17+00:00",
    "last_seen": "2026-12-23",
    "price": 27.99,
-   "sold": false
+   "sold": true
   },
   "ralph|Thrifted|https://www.thrifted.com/products/16480004276611": {
    "category": "Tops",
@@ -433239,6 +433421,3437 @@
    "first_seen": "2026-12-22T21:08:09+00:00",
    "last_seen": "2026-12-23",
    "price": 49.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497263903107": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 17.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497264427395": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 27.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265312131": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 27.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265443203": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265475971": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265541507": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265639811": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265738115": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497265869187": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266000259": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266131331": {
+   "category": "Tops",
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266262403": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266393475": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266524547": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266622851": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266753923": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266819459": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266852227": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266884995": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266950531": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497266983299": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267016067": {
+   "category": "Tops",
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267048835": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267147139": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267212675": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267310979": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267442051": {
+   "category": "Tops",
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267507587": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267573123": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267638659": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267704195": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267769731": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267835267": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267868035": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267900803": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267933571": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497267999107": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268097411": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268195715": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268294019": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268326787": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268359555": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268392323": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268457859": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268490627": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268523395": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268588931": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268621699": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268654467": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268687235": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268720003": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268752771": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268785539": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268883843": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497268982147": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269014915": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269080451": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269145987": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269211523": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269277059": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269375363": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269473667": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269506435": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269604739": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269703043": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269768579": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269834115": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269866883": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269899651": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497269932419": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270030723": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270063491": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270129027": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270194563": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270260099": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270358403": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270423939": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270522243": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270587779": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270686083": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270784387": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270882691": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497270948227": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271013763": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271079299": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271112067": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271177603": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271243139": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271341443": {
+   "category": "Tops",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271374211": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271406979": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271439747": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271538051": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271603587": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271701891": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 29.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271767427": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497271898499": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497272095107": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497272226179": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497272422787": {
+   "category": "Tops",
+   "colours": [],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497286021507": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 27.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497286676867": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 17.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497286840707": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 17.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497287233923": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 17.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497288216963": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 22.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497289462147": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 27.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497289855363": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 27.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497290150275": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 17.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497292804483": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497292935555": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293033859": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293099395": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293132163": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293164931": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293230467": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293328771": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293525379": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 31.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497293885827": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 74.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294180739": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294475651": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 19.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294639491": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 31.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294737795": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294803331": {
+   "category": "Outerwear",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294934403": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497294999939": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295098243": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295229315": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295294851": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295393155": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 74.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295458691": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 59.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295556995": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295622531": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295753603": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295819139": {
+   "category": "Outerwear",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295884675": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497295950211": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 31.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296015747": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296081283": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 31.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296114051": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296212355": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 31.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296277891": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 59.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296507267": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296671107": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296802179": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497296933251": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297031555": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297162627": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297293699": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297392003": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297621379": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297752451": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497297883523": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497298014595": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497298243971": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497298571651": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497298669955": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497298801027": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497298932099": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299128707": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299227011": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299325315": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299423619": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299554691": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299685763": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299816835": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497299947907": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300078979": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300177283": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300308355": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300406659": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300537731": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300636035": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300799875": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497300963715": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301193091": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 44.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301356931": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301488003": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301553539": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301684611": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301782915": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301881219": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497301946755": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302045059": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302143363": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302208899": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302307203": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302503811": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302602115": {
+   "category": "Other",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 46.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302667651": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302765955": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302864259": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497302962563": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303126403": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303191939": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303323011": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303486851": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303585155": {
+   "category": "Other",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303683459": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303781763": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497303880067": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 36.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497313579395": {
+   "category": "Tops",
+   "colours": [
+    "Purple"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497313644931": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497313743235": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497313808771": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497313907075": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314005379": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314070915": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314169219": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314234755": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314333059": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314398595": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314464131": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314562435": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314627971": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 31.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314726275": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314791811": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314890115": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497314955651": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315053955": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315119491": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315217795": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315283331": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315381635": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315447171": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315578243": {
+   "category": "Outerwear",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315643779": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315807619": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497315938691": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316069763": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316200835": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316364675": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316462979": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316626819": {
+   "category": "Outerwear",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316757891": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497316921731": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317020035": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317183875": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317314947": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317413251": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 43.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317511555": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317609859": {
+   "category": "Outerwear",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317708163": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317806467": {
+   "category": "Outerwear",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497317970307": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318134147": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 74.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318199683": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 39.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318297987": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318330755": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318396291": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 74.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318527363": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318560131": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318592899": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318625667": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318691203": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 74.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318723971": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318756739": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318855043": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497318953347": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319051651": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319117187": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319182723": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319248259": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319281027": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319313795": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319346563": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319379331": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319412099": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319444867": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319477635": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319510403": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319575939": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319608707": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319674243": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319707011": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319739779": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319772547": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319805315": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319838083": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319870851": {
+   "category": "Tops",
+   "colours": [
+    "Green"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319903619": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 24.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497319936387": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320001923": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320034691": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320100227": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320132995": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320165763": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320231299": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320264067": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320362371": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320460675": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320493443": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320526211": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320558979": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320591747": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320624515": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320690051": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320722819": {
+   "category": "Tops",
+   "colours": [
+    "Yellow"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320755587": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320788355": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497320952195": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497321050499": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497321083267": {
+   "category": "Tops",
+   "colours": [
+    "Grey"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497321116035": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497321148803": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497321181571": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 54.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497428169091": {
+   "category": "Tops",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497428496771": {
+   "category": "Other",
+   "colours": [
+    "Blue"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 26.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497428857219": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 42.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497429348739": {
+   "category": "Tops",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 42.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497429447043": {
+   "category": "Tops",
+   "colours": [
+    "Red"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 42.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497440686467": {
+   "category": "Tops",
+   "colours": [
+    "White"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 42.99,
+   "sold": false
+  },
+  "ralph|Thrifted|https://www.thrifted.com/products/16497442488707": {
+   "category": "Tops",
+   "colours": [
+    "Brown"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 52.99,
    "sold": false
   },
   "ralph|Tokio 7|https://tokio7ny.com/products/15471867789539": {
@@ -444824,7 +448437,7 @@
    "first_seen": "2026-08-07T23:51:24+00:00",
    "last_seen": "2026-12-23",
    "price": 90.0,
-   "sold": false
+   "sold": true
   },
   "ralph|Vintage Rare USA|https://www.vintagerareusa.com/products/9363974357207": {
    "category": "Outerwear",
@@ -479980,7 +483593,7 @@
    "first_seen": "2026-12-21T19:32:51+00:00",
    "last_seen": "2026-12-23",
    "price": 900.0,
-   "sold": false
+   "sold": true
   },
   "rick|Luxury Box ATL|https://luxuryboxatl.com/products/9160264024204": {
    "category": "Bottoms",
@@ -480786,7 +484399,7 @@
    "first_seen": "2026-05-15T20:59:13+00:00",
    "last_seen": "2026-12-23",
    "price": 575.0,
-   "sold": false
+   "sold": true
   },
   "rick|Luxury Box ATL|https://luxuryboxatl.com/products/9397506048140": {
    "category": "Outerwear",
@@ -496067,12 +499680,12 @@
    "colours": [
     "Brown"
    ],
-   "drop_at": "2026-11-23T21:44:18+00:00",
-   "drop_from": 1200.0,
+   "drop_at": "2026-12-23T15:15:24+00:00",
+   "drop_from": 960.0,
    "first_run": 0,
    "first_seen": "2026-10-27T18:06:46+00:00",
    "last_seen": "2026-12-23",
-   "price": 960.0,
+   "price": 600.0,
    "sold": false
   },
   "rick|Tokio 7|https://tokio7ny.com/products/15455270961379": {
@@ -526493,7 +530106,7 @@
    "colours": [],
    "first_run": 0,
    "first_seen": "2026-12-02T16:30:36+00:00",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
    "price": 1150.0,
    "sold": false
   },
@@ -535717,7 +539330,7 @@
    "first_seen": "2026-08-13T11:14:15+00:00",
    "last_seen": "2026-12-23",
    "price": 39612.0,
-   "sold": false
+   "sold": true
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9596866298115": {
    "category": "Outerwear",
@@ -535996,7 +539609,7 @@
    "first_seen": "2026-10-02T22:11:04+00:00",
    "last_seen": "2026-12-23",
    "price": 16284.0,
-   "sold": true
+   "sold": false
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9713263804675": {
    "category": "Tops",
@@ -537166,7 +540779,7 @@
    "first_seen": "2026-12-19T14:22:30+00:00",
    "last_seen": "2026-12-23",
    "price": 15742.0,
-   "sold": true
+   "sold": false
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9919056478467": {
    "category": "Bottoms",
@@ -537211,7 +540824,7 @@
    "first_seen": "2026-12-20T00:10:57+00:00",
    "last_seen": "2026-12-23",
    "price": 52740.0,
-   "sold": true
+   "sold": false
   },
   "yohji|Ragtag|https://ragtag-global.com/products/9923519840515": {
    "category": "Other",
@@ -544862,6 +548475,17 @@
    "first_seen": "2026-04-03T16:05:35+00:00",
    "last_seen": "2026-12-23",
    "price": 617.5,
+   "sold": false
+  },
+  "yohji|Zoo Fashions|https://www.zoofashions.com/products/6943770542129": {
+   "category": "Footwear",
+   "colours": [
+    "Black"
+   ],
+   "first_run": 1,
+   "first_seen": "2026-12-23T15:15:24+00:00",
+   "last_seen": "2026-12-23",
+   "price": 165.0,
    "sold": false
   }
  },
