@@ -51,7 +51,7 @@ SLUGS = {b["slug"] for b in BRANDS}
 PUBLICATIONS = json.loads((HERE / "publications.json").read_text(encoding="utf-8"))
 # Visitor counts: Cloudflare Web Analytics (cookie-free). The token is public by design; it sits in every page.
 _ANALYTICS = json.loads((HERE / "analytics.json").read_text(encoding="utf-8")) if (HERE / "analytics.json").exists() else {}
-ANALYTICS_SNIPPET = ((f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+ANALYTICS_SNIPPET = ((f"<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
                       f"data-cf-beacon='{json.dumps({'token': _ANALYTICS['cloudflare_token']})}'></script>\n")
                      if re.fullmatch(r"[0-9a-f]{32}", _ANALYTICS.get("cloudflare_token", "")) else "")
 for _b in BRANDS:
