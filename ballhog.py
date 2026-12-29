@@ -49,6 +49,11 @@ for _b in BRANDS:
     _b["exclude_re"] = re.compile(_b["exclude"], re.I) if _b.get("exclude") else None
 SLUGS = {b["slug"] for b in BRANDS}
 PUBLICATIONS = json.loads((HERE / "publications.json").read_text(encoding="utf-8"))
+# Visitor counts: Cloudflare Web Analytics (cookie-free). The token is public by design; it sits in every page.
+_ANALYTICS = json.loads((HERE / "analytics.json").read_text(encoding="utf-8")) if (HERE / "analytics.json").exists() else {}
+ANALYTICS_SNIPPET = ((f"<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+                      f"data-cf-beacon='{json.dumps({'token': _ANALYTICS['cloudflare_token']})}'></script>\n")
+                     if re.fullmatch(r"[0-9a-f]{32}", _ANALYTICS.get("cloudflare_token", "")) else "")
 for _b in BRANDS:
     _n = _b.get("news") or {}
     _b["news_q"] = _n.get("q") or f'"{_b["name"]}"'
@@ -1141,7 +1146,7 @@ def render_page(brand, payload, built=()):
                 .replace("__LINE_HIDDEN__", "" if lines else " hidden")
                 .replace("__LINE_OPTIONS__", options)
                 .replace("__SITES__", sites_nav(brand["slug"], built))
-                .replace("__FAVICON__", FAVICON)
+                .replace("__FAVICON__", FAVICON).replace("__ANALYTICS__", ANALYTICS_SNIPPET)
                 .replace("__DATA__", payload))
 
 
@@ -1255,7 +1260,7 @@ def render_home(built, run_iso):
         f'<li style="--i:{n}"><a href="{esc(b["slug"])}/"><span class="n">{esc(b["name"])}</span>'
         f'<span class="c"><b>{b["for_sale"]:,}</b> / {b["shops"]}</span></a></li>' for n, b in enumerate(built))
     total = sum(b["for_sale"] for b in built)
-    return (HOME.replace("__ROWS__", rows).replace("__FAVICON__", FAVICON).replace("__HENGE__", henge_svg("hg-home")).replace("__WHEN__", esc(run_iso))
+    return (HOME.replace("__ROWS__", rows).replace("__FAVICON__", FAVICON).replace("__ANALYTICS__", ANALYTICS_SNIPPET).replace("__HENGE__", henge_svg("hg-home")).replace("__WHEN__", esc(run_iso))
                 .replace("__TOTAL__", f"{total:,}").replace("__SHOPS__", str(len(SHOPS))))
 
 
@@ -1551,7 +1556,7 @@ try{const t=document.getElementById("when");t.textContent=new Date(t.dateTime).t
   start();
 })();
 </script>
-</body>
+__ANALYTICS__</body>
 </html>
 """
 
@@ -1903,7 +1908,7 @@ showView();
   });
 })();
 </script>
-</body>
+__ANALYTICS__</body>
 </html>
 """
 

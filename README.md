@@ -25,6 +25,8 @@ so gaps can be longer; each page shows the time of the last check.
 - Every designer page has a top bar: the henge mark and Ballhog (home) on the left, and a menu of every designer on the right, with a finder.
 - `themes/base.css` is the shared layout; `themes/<theme>.css` gives each designer its look.
 - `data/state.json`: what's already been seen, per designer (created and updated automatically).
+- `analytics.json`: the Cloudflare Web Analytics site token (public by design: it's in every page). When set, every page carries
+  Cloudflare's cookie-free visit counter; when empty, pages carry nothing. Visits show in Cloudflare under Analytics & Logs → Web Analytics.
 - `data/last_check.json`: the last check's request count, time taken, and any shops that asked us to slow down (Shopify answers 429).
 
 ## Adding a shop
