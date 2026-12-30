@@ -1,16 +1,14 @@
 {
- "checked": "2026-12-30T01:24:35+00:00",
+ "checked": "2026-12-30T08:34:04+00:00",
  "seconds": 231,
- "requests": 917,
+ "requests": 915,
  "refused": 0,
  "not_asked": 0,
  "stopped_early": false,
  "busy_shops": [
-  "Crybynoon Archive",
   "Japonista"
  ],
  "unreachable_shops": [
-  "Crybynoon Archive",
   "Japonista"
  ],
  "collections": 709
